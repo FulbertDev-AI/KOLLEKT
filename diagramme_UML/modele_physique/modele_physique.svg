@@ -1,0 +1,1181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6740" height="1996.0" viewBox="0 0 6740 1996.0" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="6740" height="1996.0" fill="#F8FAFC"/>
+<rect x="0" y="276" width="6740" height="1530.0" fill="#FFFFFF" opacity="0.7"/>
+<text x="60.0" y="42.0" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#0f172a" font-weight="bold" text-anchor="start" >KOLLEKT — Modèle physique de données (MPD) — PostgreSQL</text>
+<text x="60.0" y="66.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start" >16 tables · 178 colonnes · 15 types énumérés · 16 clés primaires · 30 clés étrangères · 18 index uniques · 30 index simples · aucun CHECK · aucune RLS</text>
+<text x="6680.0" y="42.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#64748b" font-weight="normal" text-anchor="end" >Source : base locale PostgreSQL 18 kollekt_db (information_schema / pg_catalog), cohérente avec les 6 migrations et backend/prisma/schema.prisma</text>
+<text x="6680.0" y="60.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#64748b" font-weight="normal" text-anchor="end" >Montants : DECIMAL(15,2) — jamais FLOAT/DOUBLE. Schéma public. Ordre physique réel des colonnes (ordinal_position).</text>
+<text x="46" y="1063" transform="rotate(-90 46 1063)" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#64748b" text-anchor="middle">TABLES PHYSIQUES POSTGRESQL — 16 TABLES, 178 COLONNES (SCHÉMA PUBLIC)</text>
+<rect x="320" y="306" width="211" height="24" rx="12" fill="#ffffff" stroke="#2563EB" stroke-width="1.2"/>
+<circle cx="333" cy="318" r="4.5" fill="#2563EB"/>
+<text x="344.0" y="322.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#2563EB" font-weight="bold" text-anchor="start" >Authentification &amp; utilisateurs</text>
+<rect x="1110" y="306" width="150" height="24" rx="12" fill="#ffffff" stroke="#0F766E" stroke-width="1.2"/>
+<circle cx="1123" cy="318" r="4.5" fill="#0F766E"/>
+<text x="1134.0" y="322.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#0F766E" font-weight="bold" text-anchor="start" >Institutions</text>
+<rect x="1900" y="306" width="150" height="24" rx="12" fill="#ffffff" stroke="#B45309" stroke-width="1.2"/>
+<circle cx="1913" cy="318" r="4.5" fill="#B45309"/>
+<text x="1924.0" y="322.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#B45309" font-weight="bold" text-anchor="start" >Agences &amp; agents</text>
+<rect x="2690" y="306" width="150" height="24" rx="12" fill="#ffffff" stroke="#7C3AED" stroke-width="1.2"/>
+<circle cx="2703" cy="318" r="4.5" fill="#7C3AED"/>
+<text x="2714.0" y="322.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#7C3AED" font-weight="bold" text-anchor="start" >Épargnants</text>
+<rect x="3480" y="306" width="204" height="24" rx="12" fill="#ffffff" stroke="#0369A1" stroke-width="1.2"/>
+<circle cx="3493" cy="318" r="4.5" fill="#0369A1"/>
+<text x="3504.0" y="322.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#0369A1" font-weight="bold" text-anchor="start" >Produits &amp; comptes d&#x27;épargne</text>
+<rect x="4270" y="306" width="165" height="24" rx="12" fill="#ffffff" stroke="#BE123C" stroke-width="1.2"/>
+<circle cx="4283" cy="318" r="4.5" fill="#BE123C"/>
+<text x="4294.0" y="322.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#BE123C" font-weight="bold" text-anchor="start" >Opérations financières</text>
+<rect x="5060" y="306" width="150" height="24" rx="12" fill="#ffffff" stroke="#4D7C0F" stroke-width="1.2"/>
+<circle cx="5073" cy="318" r="4.5" fill="#4D7C0F"/>
+<text x="5084.0" y="322.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#4D7C0F" font-weight="bold" text-anchor="start" >Notifications</text>
+<rect x="5850" y="306" width="150" height="24" rx="12" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+<circle cx="5863" cy="318" r="4.5" fill="#475569"/>
+<text x="5874.0" y="322.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="bold" text-anchor="start" >Audit</text>
+<path d="M 1580.0 842.1 L 1724.0 842.1 L 1724.0 482.5 L 1900.0 482.5" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK agences_institutionId_fkey : agences(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté agences</title></path>
+<path d="M 2370.0 482.5 L 2496.0 482.5 L 2496.0 729.1 L 2370.0 729.1" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK agents_agenceId_fkey : agents(agenceId) → agences(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté agences, 0..* côté agents</title></path>
+<path d="M 1580.0 1125.9 L 1742.0 1125.9 L 1742.0 805.2 L 1900.0 805.2" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK agents_institutionId_fkey : agents(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté agents</title></path>
+<path d="M 320.0 511.2 L 108.0 511.2 L 108.0 262.0 L 2478.0 262.0 L 2478.0 805.2 L 2370.0 805.2" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK agents_userId_fkey : agents(userId) → users(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté users, 0..* côté agents</title></path>
+<path d="M 1110.0 1031.3 L 898.0 1031.3 L 898.0 1160.5 L 790.0 1160.5" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK authentication_attempts_institutionId_fkey : authentication_attempts(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté institutions, 0..* côté authentication_attempts</title></path>
+<path d="M 320.0 590.8 L 117.0 590.8 L 117.0 1160.5 L 320.0 1160.5" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK authentication_attempts_userId_fkey : authentication_attempts(userId) → users(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté users, 0..* côté authentication_attempts</title></path>
+<path d="M 3160.0 612.8 L 3277.0 612.8 L 3277.0 1172.6 L 3480.0 1172.6" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK comptes_epargne_epargnantId_fkey : comptes_epargne(epargnantId) → epargnants(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté epargnants, 0..* côté comptes_epargne</title></path>
+<path d="M 1110.0 984.0 L 898.0 984.0 L 898.0 178.0 L 4058.0 178.0 L 4058.0 1172.6 L 3950.0 1172.6" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK comptes_epargne_institutionId_fkey : comptes_epargne(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté comptes_epargne</title></path>
+<path d="M 3480.0 500.0 L 3268.0 500.0 L 3268.0 1040.9 L 3480.0 1040.9" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK comptes_epargne_produitId_fkey : comptes_epargne(produitId) → produits_epargne(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté produits_epargne, 0..* côté comptes_epargne</title></path>
+<path d="M 790.0 511.2 L 925.0 511.2 L 925.0 546.2 L 1110.0 546.2" fill="none" stroke="#0F766E" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK demandes_inscription_decidedByUserId_fkey : demandes_inscription(decidedByUserId) → users(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté users, 0..* côté demandes_inscription</title></path>
+<path d="M 1580.0 936.7 L 1688.0 936.7 L 1688.0 276.0 L 3268.0 276.0 L 3268.0 452.2 L 3160.0 452.2" fill="none" stroke="#7C3AED" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK epargnants_institutionId_fkey : epargnants(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté epargnants</title></path>
+<path d="M 320.0 471.5 L 117.0 471.5 L 117.0 192.0 L 2487.0 192.0 L 2487.0 612.8 L 2690.0 612.8" fill="none" stroke="#7C3AED" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK epargnants_userId_fkey : epargnants(userId) → users(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté users, 0..1 côté epargnants</title></path>
+<path d="M 1110.0 1125.9 L 916.0 1125.9 L 916.0 1691.0 L 790.0 1691.0" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK institution_users_institutionId_fkey : institution_users(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté institution_users</title></path>
+<path d="M 320.0 1435.8 L 108.0 1435.8 L 108.0 1727.5 L 320.0 1727.5" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK institution_users_roleId_fkey : institution_users(roleId) → roles(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté roles, 0..* côté institution_users</title></path>
+<path d="M 320.0 630.6 L 126.0 630.6 L 126.0 1654.5 L 320.0 1654.5" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK institution_users_userId_fkey : institution_users(userId) → users(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté users, 0..* côté institution_users</title></path>
+<path d="M 1580.0 546.2 L 1733.0 546.2 L 1733.0 984.0 L 1580.0 984.0" fill="none" stroke="#0F766E" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK institutions_demandeInscriptionId_fkey : institutions(demandeInscriptionId) → demandes_inscription(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté demandes_inscription, 0..1 côté institutions</title></path>
+<path d="M 1110.0 842.1 L 907.0 842.1 L 907.0 122.0 L 6428.0 122.0 L 6428.0 480.0 L 6320.0 480.0" fill="none" stroke="#475569" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK journal_audit_institutionId_fkey : journal_audit(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté institutions, 0..* côté journal_audit</title></path>
+<path d="M 320.0 391.9 L 126.0 391.9 L 126.0 108.0 L 5638.0 108.0 L 5638.0 480.0 L 5850.0 480.0" fill="none" stroke="#475569" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK journal_audit_userId_fkey : journal_audit(userId) → users(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté users, 0..* côté journal_audit</title></path>
+<path d="M 1580.0 1078.6 L 1697.0 1078.6 L 1697.0 206.0 L 4067.0 206.0 L 4067.0 839.2 L 3950.0 839.2" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK jours_collecte_institutionId_fkey : jours_collecte(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté jours_collecte</title></path>
+<path d="M 3950.0 436.0 L 4085.0 436.0 L 4085.0 763.8 L 3950.0 763.8" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK jours_collecte_produitId_fkey : jours_collecte(produitId) → produits_epargne(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté produits_epargne, 0..* côté jours_collecte</title></path>
+<path d="M 2690.0 452.2 L 2496.0 452.2 L 2496.0 220.0 L 4848.0 220.0 L 4848.0 573.4 L 5060.0 573.4" fill="none" stroke="#4D7C0F" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK notifications_epargnantId_fkey : notifications(epargnantId) → epargnants(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté epargnants, 0..* côté notifications</title></path>
+<path d="M 1110.0 889.4 L 916.0 889.4 L 916.0 150.0 L 5647.0 150.0 L 5647.0 506.2 L 5530.0 506.2" fill="none" stroke="#4D7C0F" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK notifications_institutionId_fkey : notifications(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté notifications</title></path>
+<path d="M 320.0 431.7 L 135.0 431.7 L 135.0 136.0 L 4857.0 136.0 L 4857.0 439.1 L 5060.0 439.1" fill="none" stroke="#4D7C0F" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK notifications_userId_fkey : notifications(userId) → users(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté users, 0..* côté notifications</title></path>
+<path d="M 1580.0 889.4 L 1706.0 889.4 L 1706.0 234.0 L 4076.0 234.0 L 4076.0 564.0 L 3950.0 564.0" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK produits_epargne_institutionId_fkey : produits_epargne(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté produits_epargne</title></path>
+<path d="M 1110.0 1078.6 L 907.0 1078.6 L 907.0 1435.8 L 790.0 1435.8" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK roles_institutionId_fkey : roles(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté roles</title></path>
+<path d="M 1110.0 936.7 L 925.0 936.7 L 925.0 859.0 L 790.0 859.0" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK sessions_institutionId_fkey : sessions(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté institutions, 0..* côté sessions</title></path>
+<path d="M 320.0 551.0 L 108.0 551.0 L 108.0 859.0 L 320.0 859.0" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK sessions_userId_fkey : sessions(userId) → users(id) — ON UPDATE CASCADE ON DELETE CASCADE — cardinalité 1 côté users, 0..* côté sessions</title></path>
+<path d="M 2370.0 881.4 L 2505.0 881.4 L 2505.0 248.0 L 4866.0 248.0 L 4866.0 461.6 L 4740.0 461.6" fill="none" stroke="#BE123C" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK transactions_agentId_fkey : transactions(agentId) → agents(id) — ON UPDATE CASCADE ON DELETE SET NULL — cardinalité 0..1 côté agents, 0..* côté transactions</title></path>
+<path d="M 3950.0 1040.9 L 4094.0 1040.9 L 4094.0 551.2 L 4270.0 551.2" fill="none" stroke="#BE123C" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK transactions_compteEpargneId_fkey : transactions(compteEpargneId) → comptes_epargne(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté comptes_epargne, 0..* côté transactions</title></path>
+<path d="M 1580.0 1031.3 L 1715.0 1031.3 L 1715.0 164.0 L 4875.0 164.0 L 4875.0 640.9 L 4740.0 640.9" fill="none" stroke="#BE123C" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round"><title>FK transactions_institutionId_fkey : transactions(institutionId) → institutions(id) — ON UPDATE CASCADE ON DELETE RESTRICT — cardinalité 1 côté institutions, 0..* côté transactions</title></path>
+<line x1="1588.0" y1="836.1" x2="1588.0" y2="848.1" stroke="#B45309" stroke-width="1.6"/>
+<line x1="1900.0" y1="476.5" x2="1887.0" y2="482.5" stroke="#B45309" stroke-width="1.5"/>
+<line x1="1900.0" y1="482.5" x2="1887.0" y2="482.5" stroke="#B45309" stroke-width="1.5"/>
+<line x1="1900.0" y1="488.5" x2="1887.0" y2="482.5" stroke="#B45309" stroke-width="1.5"/>
+<circle cx="1880.0" cy="482.5" r="3.4" fill="#ffffff" stroke="#B45309" stroke-width="1.4"/>
+<circle cx="2378.0" cy="482.5" r="3.4" fill="#ffffff" stroke="#B45309" stroke-width="1.4"/>
+<line x1="2370.0" y1="723.1" x2="2383.0" y2="729.1" stroke="#B45309" stroke-width="1.5"/>
+<line x1="2370.0" y1="729.1" x2="2383.0" y2="729.1" stroke="#B45309" stroke-width="1.5"/>
+<line x1="2370.0" y1="735.1" x2="2383.0" y2="729.1" stroke="#B45309" stroke-width="1.5"/>
+<circle cx="2390.0" cy="729.1" r="3.4" fill="#ffffff" stroke="#B45309" stroke-width="1.4"/>
+<line x1="1588.0" y1="1119.9" x2="1588.0" y2="1131.9" stroke="#B45309" stroke-width="1.6"/>
+<line x1="1900.0" y1="799.2" x2="1887.0" y2="805.2" stroke="#B45309" stroke-width="1.5"/>
+<line x1="1900.0" y1="805.2" x2="1887.0" y2="805.2" stroke="#B45309" stroke-width="1.5"/>
+<line x1="1900.0" y1="811.2" x2="1887.0" y2="805.2" stroke="#B45309" stroke-width="1.5"/>
+<circle cx="1880.0" cy="805.2" r="3.4" fill="#ffffff" stroke="#B45309" stroke-width="1.4"/>
+<line x1="312.0" y1="517.2" x2="312.0" y2="505.2" stroke="#B45309" stroke-width="1.6"/>
+<line x1="2370.0" y1="799.2" x2="2383.0" y2="805.2" stroke="#B45309" stroke-width="1.5"/>
+<line x1="2370.0" y1="805.2" x2="2383.0" y2="805.2" stroke="#B45309" stroke-width="1.5"/>
+<line x1="2370.0" y1="811.2" x2="2383.0" y2="805.2" stroke="#B45309" stroke-width="1.5"/>
+<circle cx="2390.0" cy="805.2" r="3.4" fill="#ffffff" stroke="#B45309" stroke-width="1.4"/>
+<circle cx="1102.0" cy="1031.3" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="790.0" y1="1154.5" x2="803.0" y2="1160.5" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="790.0" y1="1160.5" x2="803.0" y2="1160.5" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="790.0" y1="1166.5" x2="803.0" y2="1160.5" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="810.0" cy="1160.5" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<circle cx="312.0" cy="590.8" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="320.0" y1="1154.5" x2="307.0" y2="1160.5" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320.0" y1="1160.5" x2="307.0" y2="1160.5" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320.0" y1="1166.5" x2="307.0" y2="1160.5" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="300.0" cy="1160.5" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="3168.0" y1="606.8" x2="3168.0" y2="618.8" stroke="#0369A1" stroke-width="1.6"/>
+<line x1="3480.0" y1="1166.6" x2="3467.0" y2="1172.6" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3480.0" y1="1172.6" x2="3467.0" y2="1172.6" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3480.0" y1="1178.6" x2="3467.0" y2="1172.6" stroke="#0369A1" stroke-width="1.5"/>
+<circle cx="3460.0" cy="1172.6" r="3.4" fill="#ffffff" stroke="#0369A1" stroke-width="1.4"/>
+<line x1="1102.0" y1="990.0" x2="1102.0" y2="978.0" stroke="#0369A1" stroke-width="1.6"/>
+<line x1="3950.0" y1="1166.6" x2="3963.0" y2="1172.6" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3950.0" y1="1172.6" x2="3963.0" y2="1172.6" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3950.0" y1="1178.6" x2="3963.0" y2="1172.6" stroke="#0369A1" stroke-width="1.5"/>
+<circle cx="3970.0" cy="1172.6" r="3.4" fill="#ffffff" stroke="#0369A1" stroke-width="1.4"/>
+<line x1="3472.0" y1="506.0" x2="3472.0" y2="494.0" stroke="#0369A1" stroke-width="1.6"/>
+<line x1="3480.0" y1="1034.9" x2="3467.0" y2="1040.9" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3480.0" y1="1040.9" x2="3467.0" y2="1040.9" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3480.0" y1="1046.9" x2="3467.0" y2="1040.9" stroke="#0369A1" stroke-width="1.5"/>
+<circle cx="3460.0" cy="1040.9" r="3.4" fill="#ffffff" stroke="#0369A1" stroke-width="1.4"/>
+<circle cx="798.0" cy="511.2" r="3.4" fill="#ffffff" stroke="#0F766E" stroke-width="1.4"/>
+<line x1="1110.0" y1="540.2" x2="1097.0" y2="546.2" stroke="#0F766E" stroke-width="1.5"/>
+<line x1="1110.0" y1="546.2" x2="1097.0" y2="546.2" stroke="#0F766E" stroke-width="1.5"/>
+<line x1="1110.0" y1="552.2" x2="1097.0" y2="546.2" stroke="#0F766E" stroke-width="1.5"/>
+<circle cx="1090.0" cy="546.2" r="3.4" fill="#ffffff" stroke="#0F766E" stroke-width="1.4"/>
+<line x1="1588.0" y1="930.7" x2="1588.0" y2="942.7" stroke="#7C3AED" stroke-width="1.6"/>
+<line x1="3160.0" y1="446.2" x2="3173.0" y2="452.2" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="3160.0" y1="452.2" x2="3173.0" y2="452.2" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="3160.0" y1="458.2" x2="3173.0" y2="452.2" stroke="#7C3AED" stroke-width="1.5"/>
+<circle cx="3180.0" cy="452.2" r="3.4" fill="#ffffff" stroke="#7C3AED" stroke-width="1.4"/>
+<circle cx="312.0" cy="471.5" r="3.4" fill="#ffffff" stroke="#7C3AED" stroke-width="1.4"/>
+<circle cx="2682.0" cy="612.8" r="3.4" fill="#ffffff" stroke="#7C3AED" stroke-width="1.4"/>
+<line x1="1102.0" y1="1131.9" x2="1102.0" y2="1119.9" stroke="#2563EB" stroke-width="1.6"/>
+<line x1="790.0" y1="1685.0" x2="803.0" y2="1691.0" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="790.0" y1="1691.0" x2="803.0" y2="1691.0" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="790.0" y1="1697.0" x2="803.0" y2="1691.0" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="810.0" cy="1691.0" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="312.0" y1="1441.8" x2="312.0" y2="1429.8" stroke="#2563EB" stroke-width="1.6"/>
+<line x1="320.0" y1="1721.5" x2="307.0" y2="1727.5" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320.0" y1="1727.5" x2="307.0" y2="1727.5" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320.0" y1="1733.5" x2="307.0" y2="1727.5" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="300.0" cy="1727.5" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="312.0" y1="636.6" x2="312.0" y2="624.6" stroke="#2563EB" stroke-width="1.6"/>
+<line x1="320.0" y1="1648.5" x2="307.0" y2="1654.5" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320.0" y1="1654.5" x2="307.0" y2="1654.5" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320.0" y1="1660.5" x2="307.0" y2="1654.5" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="300.0" cy="1654.5" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<circle cx="1588.0" cy="546.2" r="3.4" fill="#ffffff" stroke="#0F766E" stroke-width="1.4"/>
+<circle cx="1588.0" cy="984.0" r="3.4" fill="#ffffff" stroke="#0F766E" stroke-width="1.4"/>
+<circle cx="1102.0" cy="842.1" r="3.4" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<line x1="6320.0" y1="474.0" x2="6333.0" y2="480.0" stroke="#475569" stroke-width="1.5"/>
+<line x1="6320.0" y1="480.0" x2="6333.0" y2="480.0" stroke="#475569" stroke-width="1.5"/>
+<line x1="6320.0" y1="486.0" x2="6333.0" y2="480.0" stroke="#475569" stroke-width="1.5"/>
+<circle cx="6340.0" cy="480.0" r="3.4" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<circle cx="312.0" cy="391.9" r="3.4" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<line x1="5850.0" y1="474.0" x2="5837.0" y2="480.0" stroke="#475569" stroke-width="1.5"/>
+<line x1="5850.0" y1="480.0" x2="5837.0" y2="480.0" stroke="#475569" stroke-width="1.5"/>
+<line x1="5850.0" y1="486.0" x2="5837.0" y2="480.0" stroke="#475569" stroke-width="1.5"/>
+<circle cx="5830.0" cy="480.0" r="3.4" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<line x1="1588.0" y1="1072.6" x2="1588.0" y2="1084.6" stroke="#0369A1" stroke-width="1.6"/>
+<line x1="3950.0" y1="833.2" x2="3963.0" y2="839.2" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3950.0" y1="839.2" x2="3963.0" y2="839.2" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3950.0" y1="845.2" x2="3963.0" y2="839.2" stroke="#0369A1" stroke-width="1.5"/>
+<circle cx="3970.0" cy="839.2" r="3.4" fill="#ffffff" stroke="#0369A1" stroke-width="1.4"/>
+<line x1="3958.0" y1="430.0" x2="3958.0" y2="442.0" stroke="#0369A1" stroke-width="1.6"/>
+<line x1="3950.0" y1="757.8" x2="3963.0" y2="763.8" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3950.0" y1="763.8" x2="3963.0" y2="763.8" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3950.0" y1="769.8" x2="3963.0" y2="763.8" stroke="#0369A1" stroke-width="1.5"/>
+<circle cx="3970.0" cy="763.8" r="3.4" fill="#ffffff" stroke="#0369A1" stroke-width="1.4"/>
+<circle cx="2682.0" cy="452.2" r="3.4" fill="#ffffff" stroke="#4D7C0F" stroke-width="1.4"/>
+<line x1="5060.0" y1="567.4" x2="5047.0" y2="573.4" stroke="#4D7C0F" stroke-width="1.5"/>
+<line x1="5060.0" y1="573.4" x2="5047.0" y2="573.4" stroke="#4D7C0F" stroke-width="1.5"/>
+<line x1="5060.0" y1="579.4" x2="5047.0" y2="573.4" stroke="#4D7C0F" stroke-width="1.5"/>
+<circle cx="5040.0" cy="573.4" r="3.4" fill="#ffffff" stroke="#4D7C0F" stroke-width="1.4"/>
+<line x1="1102.0" y1="895.4" x2="1102.0" y2="883.4" stroke="#4D7C0F" stroke-width="1.6"/>
+<line x1="5530.0" y1="500.2" x2="5543.0" y2="506.2" stroke="#4D7C0F" stroke-width="1.5"/>
+<line x1="5530.0" y1="506.2" x2="5543.0" y2="506.2" stroke="#4D7C0F" stroke-width="1.5"/>
+<line x1="5530.0" y1="512.2" x2="5543.0" y2="506.2" stroke="#4D7C0F" stroke-width="1.5"/>
+<circle cx="5550.0" cy="506.2" r="3.4" fill="#ffffff" stroke="#4D7C0F" stroke-width="1.4"/>
+<circle cx="312.0" cy="431.7" r="3.4" fill="#ffffff" stroke="#4D7C0F" stroke-width="1.4"/>
+<line x1="5060.0" y1="433.1" x2="5047.0" y2="439.1" stroke="#4D7C0F" stroke-width="1.5"/>
+<line x1="5060.0" y1="439.1" x2="5047.0" y2="439.1" stroke="#4D7C0F" stroke-width="1.5"/>
+<line x1="5060.0" y1="445.1" x2="5047.0" y2="439.1" stroke="#4D7C0F" stroke-width="1.5"/>
+<circle cx="5040.0" cy="439.1" r="3.4" fill="#ffffff" stroke="#4D7C0F" stroke-width="1.4"/>
+<line x1="1588.0" y1="883.4" x2="1588.0" y2="895.4" stroke="#0369A1" stroke-width="1.6"/>
+<line x1="3950.0" y1="558.0" x2="3963.0" y2="564.0" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3950.0" y1="564.0" x2="3963.0" y2="564.0" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3950.0" y1="570.0" x2="3963.0" y2="564.0" stroke="#0369A1" stroke-width="1.5"/>
+<circle cx="3970.0" cy="564.0" r="3.4" fill="#ffffff" stroke="#0369A1" stroke-width="1.4"/>
+<line x1="1102.0" y1="1084.6" x2="1102.0" y2="1072.6" stroke="#2563EB" stroke-width="1.6"/>
+<line x1="790.0" y1="1429.8" x2="803.0" y2="1435.8" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="790.0" y1="1435.8" x2="803.0" y2="1435.8" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="790.0" y1="1441.8" x2="803.0" y2="1435.8" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="810.0" cy="1435.8" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<circle cx="1102.0" cy="936.7" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="790.0" y1="853.0" x2="803.0" y2="859.0" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="790.0" y1="859.0" x2="803.0" y2="859.0" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="790.0" y1="865.0" x2="803.0" y2="859.0" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="810.0" cy="859.0" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="312.0" y1="557.0" x2="312.0" y2="545.0" stroke="#2563EB" stroke-width="1.6"/>
+<line x1="320.0" y1="853.0" x2="307.0" y2="859.0" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320.0" y1="859.0" x2="307.0" y2="859.0" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320.0" y1="865.0" x2="307.0" y2="859.0" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="300.0" cy="859.0" r="3.4" fill="#ffffff" stroke="#2563EB" stroke-width="1.4"/>
+<circle cx="2378.0" cy="881.4" r="3.4" fill="#ffffff" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="4740.0" y1="455.6" x2="4753.0" y2="461.6" stroke="#BE123C" stroke-width="1.5"/>
+<line x1="4740.0" y1="461.6" x2="4753.0" y2="461.6" stroke="#BE123C" stroke-width="1.5"/>
+<line x1="4740.0" y1="467.6" x2="4753.0" y2="461.6" stroke="#BE123C" stroke-width="1.5"/>
+<circle cx="4760.0" cy="461.6" r="3.4" fill="#ffffff" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="3958.0" y1="1034.9" x2="3958.0" y2="1046.9" stroke="#BE123C" stroke-width="1.6"/>
+<line x1="4270.0" y1="545.2" x2="4257.0" y2="551.2" stroke="#BE123C" stroke-width="1.5"/>
+<line x1="4270.0" y1="551.2" x2="4257.0" y2="551.2" stroke="#BE123C" stroke-width="1.5"/>
+<line x1="4270.0" y1="557.2" x2="4257.0" y2="551.2" stroke="#BE123C" stroke-width="1.5"/>
+<circle cx="4250.0" cy="551.2" r="3.4" fill="#ffffff" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="1588.0" y1="1025.3" x2="1588.0" y2="1037.3" stroke="#BE123C" stroke-width="1.6"/>
+<line x1="4740.0" y1="634.9" x2="4753.0" y2="640.9" stroke="#BE123C" stroke-width="1.5"/>
+<line x1="4740.0" y1="640.9" x2="4753.0" y2="640.9" stroke="#BE123C" stroke-width="1.5"/>
+<line x1="4740.0" y1="646.9" x2="4753.0" y2="640.9" stroke="#BE123C" stroke-width="1.5"/>
+<circle cx="4760.0" cy="640.9" r="3.4" fill="#ffffff" stroke="#BE123C" stroke-width="1.4"/>
+<rect x="1586.0" y="825.1" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1588.0" y="835.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1598.1" y="835.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="1833.3" y="465.5" width="60.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1892.0" y="475.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="1871.0" y="475.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">agences</text>
+<rect x="2376.0" y="465.5" width="55.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2378.0" y="475.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="2399.0" y="475.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">agence</text>
+<rect x="2376.0" y="712.1" width="55.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2378.0" y="722.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="2399.0" y="722.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">agents</text>
+<rect x="1586.0" y="1108.9" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1588.0" y="1118.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1598.1" y="1118.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="1838.4" y="788.2" width="55.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1892.0" y="798.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="1871.0" y="798.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">agents</text>
+<rect x="250.4" y="494.2" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="504.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="301.9" y="504.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="2376.0" y="788.2" width="55.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2378.0" y="798.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="2399.0" y="798.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">agents</text>
+<rect x="1029.5" y="1014.3" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1102.0" y="1024.3" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="1081.0" y="1024.3" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="796.0" y="1143.5" width="73.8" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="798.0" y="1153.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="819.0" y="1153.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">tentatives</text>
+<rect x="239.5" y="573.8" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="583.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="291.0" y="583.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="240.2" y="1143.5" width="73.8" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="1153.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="291.0" y="1153.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">tentatives</text>
+<rect x="3166.0" y="595.8" width="60.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3168.0" y="605.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="3178.1" y="605.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">epargnant</text>
+<rect x="3409.8" y="1155.6" width="64.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3472.0" y="1165.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="3451.0" y="1165.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">comptes</text>
+<rect x="1040.4" y="967.0" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1102.0" y="977.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="1091.9" y="977.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="3956.0" y="1155.6" width="64.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3958.0" y="1165.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3979.0" y="1165.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">comptes</text>
+<rect x="3426.4" y="483.0" width="47.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3472.0" y="493.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="3461.9" y="493.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">produit</text>
+<rect x="3409.8" y="1023.9" width="64.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3472.0" y="1033.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="3451.0" y="1033.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">comptes</text>
+<rect x="796.0" y="494.2" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="798.0" y="504.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="819.0" y="504.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">decideur</text>
+<rect x="1034.7" y="529.2" width="69.3" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1102.0" y="539.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="1081.0" y="539.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">demandes</text>
+<rect x="1586.0" y="919.7" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1588.0" y="929.7" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1598.1" y="929.7" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="3166.0" y="435.2" width="76.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3168.0" y="445.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3189.0" y="445.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">epargnants</text>
+<rect x="239.5" y="454.5" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="464.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="291.0" y="464.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="2632.8" y="595.8" width="51.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2682.0" y="605.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="2661.0" y="605.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">profil</text>
+<rect x="1040.4" y="1108.9" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1102.0" y="1118.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="1091.9" y="1118.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="796.0" y="1674.0" width="68.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="798.0" y="1684.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="819.0" y="1684.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">adhesions</text>
+<rect x="281.7" y="1418.8" width="32.3" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="1428.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="301.9" y="1428.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">role</text>
+<rect x="245.3" y="1710.5" width="68.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="1720.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="291.0" y="1720.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">adhesions</text>
+<rect x="250.4" y="613.6" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="623.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="301.9" y="623.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="245.3" y="1637.5" width="68.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="1647.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="291.0" y="1647.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">adhesions</text>
+<rect x="1586.0" y="529.2" width="64.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1588.0" y="539.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="1609.0" y="539.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">demande</text>
+<rect x="1586.0" y="967.0" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1588.0" y="977.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="1609.0" y="977.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="1029.5" y="825.1" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1102.0" y="835.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="1081.0" y="835.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="6326.0" y="463.0" width="58.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="6328.0" y="473.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="6349.0" y="473.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">journal</text>
+<rect x="239.5" y="374.9" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="384.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="291.0" y="384.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="5785.5" y="463.0" width="58.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="5842.0" y="473.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="5821.0" y="473.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">journal</text>
+<rect x="1586.0" y="1061.6" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1588.0" y="1071.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1598.1" y="1071.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="3956.0" y="822.2" width="50.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3958.0" y="832.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3979.0" y="832.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">jours</text>
+<rect x="3956.0" y="419.0" width="47.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3958.0" y="429.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="3968.1" y="429.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">produit</text>
+<rect x="3956.0" y="746.8" width="50.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3958.0" y="756.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3979.0" y="756.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">jours</text>
+<rect x="2613.1" y="435.2" width="70.9" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2682.0" y="445.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="2661.0" y="445.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">epargnant</text>
+<rect x="4969.3" y="556.4" width="84.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="5052.0" y="566.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="5031.0" y="566.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">notifications</text>
+<rect x="1040.4" y="872.4" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1102.0" y="882.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="1091.9" y="882.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="5536.0" y="489.2" width="84.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="5538.0" y="499.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="5559.0" y="499.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">notifications</text>
+<rect x="239.5" y="414.7" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="424.7" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="291.0" y="424.7" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="4969.3" y="422.1" width="84.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="5052.0" y="432.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="5031.0" y="432.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">notifications</text>
+<rect x="1586.0" y="872.4" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1588.0" y="882.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1598.1" y="882.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="3956.0" y="547.0" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3958.0" y="557.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3979.0" y="557.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">produits</text>
+<rect x="1040.4" y="1061.6" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1102.0" y="1071.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="1091.9" y="1071.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="796.0" y="1418.8" width="48.3" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="798.0" y="1428.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="819.0" y="1428.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">roles</text>
+<rect x="1029.5" y="919.7" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1102.0" y="929.7" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="1081.0" y="929.7" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="796.0" y="842.0" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="798.0" y="852.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="819.0" y="852.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">sessions</text>
+<rect x="250.4" y="534.0" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="544.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="301.9" y="544.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="250.4" y="842.0" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="312.0" y="852.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="291.0" y="852.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">sessions</text>
+<rect x="2376.0" y="864.4" width="50.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2378.0" y="874.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="2399.0" y="874.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">agent</text>
+<rect x="4746.0" y="444.6" width="84.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="4748.0" y="454.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="4769.0" y="454.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">transactions</text>
+<rect x="3956.0" y="1023.9" width="48.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3958.0" y="1033.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="3968.1" y="1033.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">compte</text>
+<rect x="4180.0" y="534.2" width="84.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="4262.0" y="544.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="4241.0" y="544.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">transactions</text>
+<rect x="1586.0" y="1014.3" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1588.0" y="1024.3" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1598.1" y="1024.3" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="4746.0" y="623.9" width="84.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="4748.0" y="633.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="4769.0" y="633.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">transactions</text>
+<rect x="1900" y="340" width="470" height="275.0" rx="6" fill="#ffffff"/>
+<path d="M 1900 346 Q 1900 340 1906 340 L 2364 340 Q 2370 340 2370 346 L 2370 376 L 1900 376 Z" fill="#B45309"/>
+<rect x="1900" y="340" width="470" height="275.0" rx="6" fill="none" stroke="#B45309" stroke-width="1.5"/>
+<line x1="1900" y1="376" x2="2370" y2="376" stroke="#B45309" stroke-width="1.2"/>
+<text x="1912.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="2358.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >10 colonnes</text>
+<text x="2135.0" y="369.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >agences</text>
+<rect x="1909" y="384.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="1918.5" y="393.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="1964.0" y="395.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="2334.0" y="395.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="1901" y="400.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="1909" y="402.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="1918.5" y="411.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="1964.0" y="412.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="2334.0" y="412.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="1964.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >name</text>
+<text x="2334.0" y="430.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="1901" y="435.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1964.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >code</text>
+<text x="2334.0" y="447.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1964.0" y="465.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >address</text>
+<text x="2334.0" y="465.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="2362.0" y="465.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="1901" y="470.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1964.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >city</text>
+<text x="2334.0" y="482.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="2362.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1964.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >phone</text>
+<text x="2334.0" y="500.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="2362.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="1901" y="505.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1964.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >isActive</text>
+<text x="2334.0" y="517.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >boolean</text>
+<text x="1964.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="2334.0" y="535.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<rect x="1901" y="540.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1964.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >updatedAt</text>
+<text x="2334.0" y="552.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="1908" y1="566.0" x2="2362" y2="566.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="1912.0" y="580.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (institutionId, code)</text>
+<text x="1912.0" y="592.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<rect x="1900" y="659.0" width="470" height="282.5" rx="6" fill="#ffffff"/>
+<path d="M 1900 665.0 Q 1900 659.0 1906 659.0 L 2364 659.0 Q 2370 659.0 2370 665.0 L 2370 695.0 L 1900 695.0 Z" fill="#B45309"/>
+<rect x="1900" y="659.0" width="470" height="282.5" rx="6" fill="none" stroke="#B45309" stroke-width="1.5"/>
+<line x1="1900" y1="695.0" x2="2370" y2="695.0" stroke="#B45309" stroke-width="1.2"/>
+<text x="1912.0" y="673.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="2358.0" y="673.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >9 colonnes</text>
+<text x="2135.0" y="688.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >agents</text>
+<rect x="1909" y="703.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="1918.5" y="712.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="1964.0" y="714.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="2334.0" y="714.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="1901" y="719.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="1909" y="721.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="1918.5" y="730.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="1964.0" y="731.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="2334.0" y="731.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="1909" y="738.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="1918.5" y="747.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="1964.0" y="749.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >userId</text>
+<text x="2334.0" y="749.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="1901" y="754.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="1909" y="756.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="1918.5" y="765.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="1964.0" y="766.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >agenceId</text>
+<text x="2334.0" y="766.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="2362.0" y="766.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1964.0" y="784.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >matricule</text>
+<text x="2334.0" y="784.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="1901" y="789.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1964.0" y="801.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >address</text>
+<text x="2334.0" y="801.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="2362.0" y="801.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1964.0" y="819.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >status</text>
+<text x="2334.0" y="819.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >AgentStatus</text>
+<rect x="1901" y="824.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1964.0" y="836.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="2334.0" y="836.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="1964.0" y="854.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >updatedAt</text>
+<text x="2334.0" y="854.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="1908" y1="867.5" x2="2362" y2="867.5" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="1912.0" y="881.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (institutionId, matricule)</text>
+<text x="1912.0" y="894.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (institutionId, userId)</text>
+<text x="1912.0" y="906.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (agenceId)</text>
+<text x="1912.0" y="919.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<rect x="320" y="1035.5" width="470" height="240.0" rx="6" fill="#ffffff"/>
+<path d="M 320 1041.5 Q 320 1035.5 326 1035.5 L 784 1035.5 Q 790 1035.5 790 1041.5 L 790 1071.5 L 320 1071.5 Z" fill="#2563EB"/>
+<rect x="320" y="1035.5" width="470" height="240.0" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="1071.5" x2="790" y2="1071.5" stroke="#2563EB" stroke-width="1.2"/>
+<text x="332.0" y="1049.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="778.0" y="1049.5" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >8 colonnes</text>
+<text x="555.0" y="1065.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >authentication_attempts</text>
+<rect x="329" y="1080.0" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="338.5" y="1089.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="384.0" y="1090.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="754.0" y="1090.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="321" y="1095.5" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="329" y="1097.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="338.5" y="1106.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="384.0" y="1108.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="754.0" y="1108.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="782.0" y="1108.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="329" y="1115.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="338.5" y="1124.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="384.0" y="1125.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >userId</text>
+<text x="754.0" y="1125.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="782.0" y="1125.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="321" y="1130.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="1143.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >identifierFingerprint</text>
+<text x="754.0" y="1143.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="384.0" y="1160.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >success</text>
+<text x="754.0" y="1160.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >boolean</text>
+<rect x="321" y="1165.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="1178.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >ipAddress</text>
+<text x="754.0" y="1178.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="782.0" y="1178.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="384.0" y="1195.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >userAgent</text>
+<text x="754.0" y="1195.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="782.0" y="1195.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="321" y="1200.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="1213.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="754.0" y="1213.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="328" y1="1226.5" x2="782" y2="1226.5" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="332.0" y="1240.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (identifierFingerprint, createdAt)</text>
+<text x="332.0" y="1253.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId, createdAt)</text>
+<rect x="3480" y="943.0" width="470" height="317.5" rx="6" fill="#ffffff"/>
+<path d="M 3480 949.0 Q 3480 943.0 3486 943.0 L 3944 943.0 Q 3950 943.0 3950 949.0 L 3950 979.0 L 3480 979.0 Z" fill="#0369A1"/>
+<rect x="3480" y="943.0" width="470" height="317.5" rx="6" fill="none" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3480" y1="979.0" x2="3950" y2="979.0" stroke="#0369A1" stroke-width="1.2"/>
+<text x="3492.0" y="957.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="3938.0" y="957.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >11 colonnes</text>
+<text x="3715.0" y="972.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >comptes_epargne</text>
+<rect x="3489" y="987.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="3498.5" y="996.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="3544.0" y="998.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="3914.0" y="998.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="3481" y="1003.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="3489" y="1005.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="3498.5" y="1014.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="3544.0" y="1015.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="3914.0" y="1015.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="3489" y="1022.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="3498.5" y="1031.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="3544.0" y="1033.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >epargnantId</text>
+<text x="3914.0" y="1033.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="3481" y="1038.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="3489" y="1040.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="3498.5" y="1049.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="3544.0" y="1050.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >produitId</text>
+<text x="3914.0" y="1050.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="3544.0" y="1068.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >accountNumber</text>
+<text x="3914.0" y="1068.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="3481" y="1073.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="1085.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >balance</text>
+<text x="3914.0" y="1085.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >decimal(15,2)</text>
+<text x="3544.0" y="1103.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >status</text>
+<text x="3914.0" y="1103.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >AccountStatus</text>
+<rect x="3481" y="1108.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="1120.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >openedAt</text>
+<text x="3914.0" y="1120.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="3544.0" y="1138.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >closedAt</text>
+<text x="3914.0" y="1138.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="3942.0" y="1138.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="3481" y="1143.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="1155.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="3914.0" y="1155.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="3544.0" y="1173.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >updatedAt</text>
+<text x="3914.0" y="1173.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="3488" y1="1186.5" x2="3942" y2="1186.5" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="3492.0" y="1200.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (institutionId, accountNumber)</text>
+<text x="3492.0" y="1213.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (epargnantId)</text>
+<text x="3492.0" y="1225.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<text x="3492.0" y="1238.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (produitId)</text>
+<rect x="1110" y="340" width="470" height="402.5" rx="6" fill="#ffffff"/>
+<path d="M 1110 346 Q 1110 340 1116 340 L 1574 340 Q 1580 340 1580 346 L 1580 376 L 1110 376 Z" fill="#0F766E"/>
+<rect x="1110" y="340" width="470" height="402.5" rx="6" fill="none" stroke="#0F766E" stroke-width="1.5"/>
+<line x1="1110" y1="376" x2="1580" y2="376" stroke="#0F766E" stroke-width="1.2"/>
+<text x="1122.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="1568.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >18 colonnes</text>
+<text x="1345.0" y="369.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >demandes_inscription</text>
+<rect x="1119" y="384.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="1128.5" y="393.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="1174.0" y="395.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="1544.0" y="395.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="1111" y="400.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="412.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >denomination</text>
+<text x="1544.0" y="412.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1174.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >sigle</text>
+<text x="1544.0" y="430.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="1111" y="435.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >adresse</text>
+<text x="1544.0" y="447.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1174.0" y="465.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >ville</text>
+<text x="1544.0" y="465.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="1111" y="470.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >emailContact</text>
+<text x="1544.0" y="482.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1174.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >telephoneContact</text>
+<text x="1544.0" y="500.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="1111" y="505.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >nomResponsable</text>
+<text x="1544.0" y="517.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1174.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >statut</text>
+<text x="1544.0" y="535.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >RegistrationStatus</text>
+<rect x="1111" y="540.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >dateDecision</text>
+<text x="1544.0" y="552.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="1572.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1174.0" y="570.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >motifRejet</text>
+<text x="1544.0" y="570.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="570.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="1111" y="575.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="587.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="1544.0" y="587.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="1174.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >updatedAt</text>
+<text x="1544.0" y="605.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<rect x="1111" y="610.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="1119" y="612.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="1128.5" y="621.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="1174.0" y="622.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >decidedByUserId</text>
+<text x="1544.0" y="622.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="1572.0" y="622.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1174.0" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >fonctionResponsable</text>
+<text x="1544.0" y="640.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="1111" y="645.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="657.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >message</text>
+<text x="1544.0" y="657.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="657.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1174.0" y="675.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >pays</text>
+<text x="1544.0" y="675.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="675.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="1111" y="680.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="692.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >siteWeb</text>
+<text x="1544.0" y="692.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="692.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<line x1="1118" y1="706.0" x2="1572" y2="706.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="1122.0" y="720.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (statut)</text>
+<rect x="2690" y="340" width="470" height="375.0" rx="6" fill="#ffffff"/>
+<path d="M 2690 346 Q 2690 340 2696 340 L 3154 340 Q 3160 340 3160 346 L 3160 376 L 2690 376 Z" fill="#7C3AED"/>
+<rect x="2690" y="340" width="470" height="375.0" rx="6" fill="none" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="2690" y1="376" x2="3160" y2="376" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="2702.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="3148.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >15 colonnes</text>
+<text x="2925.0" y="369.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >epargnants</text>
+<rect x="2699" y="384.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="2708.5" y="393.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="2754.0" y="395.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="3124.0" y="395.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="2691" y="400.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="2699" y="402.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="2708.5" y="411.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="2754.0" y="412.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="3124.0" y="412.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="2699" y="419.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="2708.5" y="428.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<rect x="2721" y="419.5" width="15" height="12.5" rx="2.5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="2728.5" y="428.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#5B21B6" font-weight="bold" text-anchor="middle" >U</text>
+<text x="2754.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >userId</text>
+<text x="3124.0" y="430.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="3152.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="2691" y="435.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="2699" y="437.0" width="15" height="12.5" rx="2.5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="2706.5" y="446.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#5B21B6" font-weight="bold" text-anchor="middle" >U</text>
+<text x="2754.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >clientCode</text>
+<text x="3124.0" y="447.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="2754.0" y="465.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >firstName</text>
+<text x="3124.0" y="465.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="2691" y="470.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="2754.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >lastName</text>
+<text x="3124.0" y="482.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="2754.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >phone</text>
+<text x="3124.0" y="500.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="2691" y="505.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="2754.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >address</text>
+<text x="3124.0" y="517.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="3152.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="2754.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >city</text>
+<text x="3124.0" y="535.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="3152.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="2691" y="540.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="2754.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >status</text>
+<text x="3124.0" y="552.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >SaverStatus</text>
+<text x="2754.0" y="570.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="3124.0" y="570.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<rect x="2691" y="575.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="2754.0" y="587.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >updatedAt</text>
+<text x="3124.0" y="587.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="2754.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >pinHash</text>
+<text x="3124.0" y="605.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="3152.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="2691" y="610.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="2754.0" y="622.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >pinMustChange</text>
+<text x="3124.0" y="622.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >boolean</text>
+<text x="2754.0" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >pinUpdatedAt</text>
+<text x="3124.0" y="640.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="3152.0" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<line x1="2698" y1="653.5" x2="3152" y2="653.5" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="2702.0" y="667.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (institutionId, clientCode)</text>
+<text x="2702.0" y="680.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<text x="2702.0" y="692.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (phone)</text>
+<rect x="320" y="1586.0" width="470" height="200.0" rx="6" fill="#ffffff"/>
+<path d="M 320 1592.0 Q 320 1586.0 326 1586.0 L 784 1586.0 Q 790 1586.0 790 1592.0 L 790 1622.0 L 320 1622.0 Z" fill="#2563EB"/>
+<rect x="320" y="1586.0" width="470" height="200.0" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="1622.0" x2="790" y2="1622.0" stroke="#2563EB" stroke-width="1.2"/>
+<text x="332.0" y="1600.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="778.0" y="1600.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >5 colonnes</text>
+<text x="555.0" y="1615.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >institution_users</text>
+<rect x="329" y="1630.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="338.5" y="1639.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="384.0" y="1641.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="754.0" y="1641.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="321" y="1646.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="329" y="1648.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="338.5" y="1657.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="384.0" y="1658.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >userId</text>
+<text x="754.0" y="1658.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="329" y="1665.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="338.5" y="1674.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="384.0" y="1676.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="754.0" y="1676.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="321" y="1681.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="329" y="1683.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="338.5" y="1692.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="384.0" y="1693.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >roleId</text>
+<text x="754.0" y="1693.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="384.0" y="1711.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="754.0" y="1711.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="328" y1="1724.5" x2="782" y2="1724.5" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="332.0" y="1738.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (userId, institutionId)</text>
+<text x="332.0" y="1751.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<text x="332.0" y="1763.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (roleId)</text>
+<rect x="1110" y="786.5" width="470" height="385.0" rx="6" fill="#ffffff"/>
+<path d="M 1110 792.5 Q 1110 786.5 1116 786.5 L 1574 786.5 Q 1580 786.5 1580 792.5 L 1580 822.5 L 1110 822.5 Z" fill="#0F766E"/>
+<rect x="1110" y="786.5" width="470" height="385.0" rx="6" fill="none" stroke="#0F766E" stroke-width="1.5"/>
+<line x1="1110" y1="822.5" x2="1580" y2="822.5" stroke="#0F766E" stroke-width="1.2"/>
+<text x="1122.0" y="800.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="1568.0" y="800.5" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >17 colonnes</text>
+<text x="1345.0" y="816.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >institutions</text>
+<rect x="1119" y="831.0" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="1128.5" y="840.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="1174.0" y="841.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="1544.0" y="841.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="1111" y="846.5" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="1119" y="848.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="1128.5" y="857.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<rect x="1141" y="848.5" width="15" height="12.5" rx="2.5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="1148.5" y="857.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#5B21B6" font-weight="bold" text-anchor="middle" >U</text>
+<text x="1174.0" y="859.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >demandeInscriptionId</text>
+<text x="1544.0" y="859.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="1572.0" y="859.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1174.0" y="876.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >name</text>
+<text x="1544.0" y="876.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="1111" y="881.5" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="1119" y="883.5" width="15" height="12.5" rx="2.5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="1126.5" y="892.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#5B21B6" font-weight="bold" text-anchor="middle" >U</text>
+<text x="1174.0" y="894.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >slug</text>
+<text x="1544.0" y="894.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="1119" y="901.0" width="15" height="12.5" rx="2.5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="1126.5" y="910.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#5B21B6" font-weight="bold" text-anchor="middle" >U</text>
+<text x="1174.0" y="911.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >email</text>
+<text x="1544.0" y="911.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="1111" y="916.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="929.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >phone</text>
+<text x="1544.0" y="929.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="929.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1174.0" y="946.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >address</text>
+<text x="1544.0" y="946.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="946.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="1111" y="951.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="964.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >city</text>
+<text x="1544.0" y="964.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="964.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1174.0" y="981.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >logoUrl</text>
+<text x="1544.0" y="981.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="981.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="1111" y="986.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="999.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >primaryColor</text>
+<text x="1544.0" y="999.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="999.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1174.0" y="1016.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >status</text>
+<text x="1544.0" y="1016.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >InstitutionStatus</text>
+<rect x="1111" y="1021.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="1034.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="1544.0" y="1034.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="1174.0" y="1051.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >updatedAt</text>
+<text x="1544.0" y="1051.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<rect x="1111" y="1056.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="1069.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >accentColor</text>
+<text x="1544.0" y="1069.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="1069.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1174.0" y="1086.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >backgroundColor</text>
+<text x="1544.0" y="1086.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="1086.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="1111" y="1091.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="1174.0" y="1104.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >commercialName</text>
+<text x="1544.0" y="1104.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="1104.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="1174.0" y="1121.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >secondaryColor</text>
+<text x="1544.0" y="1121.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="1572.0" y="1121.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<line x1="1118" y1="1135.0" x2="1572" y2="1135.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="1122.0" y="1149.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (status)</text>
+<rect x="5850" y="340" width="470" height="270.0" rx="6" fill="#ffffff"/>
+<path d="M 5850 346 Q 5850 340 5856 340 L 6314 340 Q 6320 340 6320 346 L 6320 376 L 5850 376 Z" fill="#475569"/>
+<rect x="5850" y="340" width="470" height="270.0" rx="6" fill="none" stroke="#475569" stroke-width="1.5"/>
+<line x1="5850" y1="376" x2="6320" y2="376" stroke="#475569" stroke-width="1.2"/>
+<text x="5862.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="6308.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >9 colonnes</text>
+<text x="6085.0" y="369.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >journal_audit</text>
+<rect x="5859" y="384.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="5868.5" y="393.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="5914.0" y="395.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="6284.0" y="395.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="5851" y="400.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="5859" y="402.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="5868.5" y="411.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="5914.0" y="412.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="6284.0" y="412.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="6312.0" y="412.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="5859" y="419.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="5868.5" y="428.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="5914.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >userId</text>
+<text x="6284.0" y="430.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="6312.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="5851" y="435.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="5914.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >action</text>
+<text x="6284.0" y="447.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="5914.0" y="465.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >entity</text>
+<text x="6284.0" y="465.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="5851" y="470.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="5914.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >entityId</text>
+<text x="6284.0" y="482.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="6312.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="5914.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >details</text>
+<text x="6284.0" y="500.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >jsonb</text>
+<text x="6312.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="5851" y="505.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="5914.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >ipAddress</text>
+<text x="6284.0" y="517.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="6312.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="5914.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="6284.0" y="535.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="5858" y1="548.5" x2="6312" y2="548.5" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="5862.0" y="562.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (createdAt)</text>
+<text x="5862.0" y="575.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<text x="5862.0" y="587.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (userId)</text>
+<rect x="3480" y="694.0" width="470" height="205.0" rx="6" fill="#ffffff"/>
+<path d="M 3480 700.0 Q 3480 694.0 3486 694.0 L 3944 694.0 Q 3950 694.0 3950 700.0 L 3950 730.0 L 3480 730.0 Z" fill="#0369A1"/>
+<rect x="3480" y="694.0" width="470" height="205.0" rx="6" fill="none" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3480" y1="730.0" x2="3950" y2="730.0" stroke="#0369A1" stroke-width="1.2"/>
+<text x="3492.0" y="708.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="3938.0" y="708.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >6 colonnes</text>
+<text x="3715.0" y="723.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >jours_collecte</text>
+<rect x="3489" y="738.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="3498.5" y="747.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="3544.0" y="749.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="3914.0" y="749.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="3481" y="754.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="3489" y="756.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="3498.5" y="765.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="3544.0" y="766.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="3914.0" y="766.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="3489" y="773.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="3498.5" y="782.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="3544.0" y="784.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >produitId</text>
+<text x="3914.0" y="784.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="3481" y="789.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="801.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >dayOfWeek</text>
+<text x="3914.0" y="801.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >integer</text>
+<text x="3544.0" y="819.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >collectionTime</text>
+<text x="3914.0" y="819.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="3942.0" y="819.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="3481" y="824.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="836.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="3914.0" y="836.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="3488" y1="850.0" x2="3942" y2="850.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="3492.0" y="864.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (produitId, dayOfWeek)</text>
+<text x="3492.0" y="876.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<rect x="5060" y="340" width="470" height="322.5" rx="6" fill="#ffffff"/>
+<path d="M 5060 346 Q 5060 340 5066 340 L 5524 340 Q 5530 340 5530 346 L 5530 376 L 5060 376 Z" fill="#4D7C0F"/>
+<rect x="5060" y="340" width="470" height="322.5" rx="6" fill="none" stroke="#4D7C0F" stroke-width="1.5"/>
+<line x1="5060" y1="376" x2="5530" y2="376" stroke="#4D7C0F" stroke-width="1.2"/>
+<text x="5072.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="5518.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >12 colonnes</text>
+<text x="5295.0" y="369.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >notifications</text>
+<rect x="5069" y="384.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="5078.5" y="393.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="5124.0" y="395.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="5494.0" y="395.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="5061" y="400.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="5069" y="402.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="5078.5" y="411.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="5124.0" y="412.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="5494.0" y="412.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="5069" y="419.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="5078.5" y="428.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="5124.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >userId</text>
+<text x="5494.0" y="430.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="5522.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="5061" y="435.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="5069" y="437.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="5078.5" y="446.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="5124.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >epargnantId</text>
+<text x="5494.0" y="447.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="5522.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="5124.0" y="465.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >type</text>
+<text x="5494.0" y="465.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >NotificationType</text>
+<rect x="5061" y="470.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="5124.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >channel</text>
+<text x="5494.0" y="482.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >NotificationChannel</text>
+<text x="5124.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >status</text>
+<text x="5494.0" y="500.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >NotificationStatus</text>
+<rect x="5061" y="505.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="5124.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >title</text>
+<text x="5494.0" y="517.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="5124.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >message</text>
+<text x="5494.0" y="535.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="5061" y="540.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="5124.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >sentAt</text>
+<text x="5494.0" y="552.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="5522.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="5124.0" y="570.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >readAt</text>
+<text x="5494.0" y="570.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="5522.0" y="570.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="5061" y="575.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="5124.0" y="587.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="5494.0" y="587.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="5068" y1="601.0" x2="5522" y2="601.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="5072.0" y="615.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (epargnantId)</text>
+<text x="5072.0" y="627.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<text x="5072.0" y="640.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (userId)</text>
+<rect x="3480" y="340" width="470" height="310.0" rx="6" fill="#ffffff"/>
+<path d="M 3480 346 Q 3480 340 3486 340 L 3944 340 Q 3950 340 3950 346 L 3950 376 L 3480 376 Z" fill="#0369A1"/>
+<rect x="3480" y="340" width="470" height="310.0" rx="6" fill="none" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3480" y1="376" x2="3950" y2="376" stroke="#0369A1" stroke-width="1.2"/>
+<text x="3492.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="3938.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >12 colonnes</text>
+<text x="3715.0" y="369.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >produits_epargne</text>
+<rect x="3489" y="384.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="3498.5" y="393.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="3544.0" y="395.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="3914.0" y="395.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="3481" y="400.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="3489" y="402.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="3498.5" y="411.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="3544.0" y="412.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="3914.0" y="412.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="3544.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >name</text>
+<text x="3914.0" y="430.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="3481" y="435.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >code</text>
+<text x="3914.0" y="447.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="3544.0" y="465.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >category</text>
+<text x="3914.0" y="465.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >ProductCategory</text>
+<rect x="3481" y="470.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >frequency</text>
+<text x="3914.0" y="482.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >CollectionFrequency</text>
+<text x="3544.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >minAmount</text>
+<text x="3914.0" y="500.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >decimal(15,2)</text>
+<text x="3942.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="3481" y="505.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >maxAmount</text>
+<text x="3914.0" y="517.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >decimal(15,2)</text>
+<text x="3942.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="3544.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >description</text>
+<text x="3914.0" y="535.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="3942.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="3481" y="540.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >status</text>
+<text x="3914.0" y="552.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >ProductStatus</text>
+<text x="3544.0" y="570.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="3914.0" y="570.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<rect x="3481" y="575.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="3544.0" y="587.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >updatedAt</text>
+<text x="3914.0" y="587.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="3488" y1="601.0" x2="3942" y2="601.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="3492.0" y="615.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (institutionId, code)</text>
+<text x="3492.0" y="627.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<rect x="320" y="1319.5" width="470" height="222.5" rx="6" fill="#ffffff"/>
+<path d="M 320 1325.5 Q 320 1319.5 326 1319.5 L 784 1319.5 Q 790 1319.5 790 1325.5 L 790 1355.5 L 320 1355.5 Z" fill="#2563EB"/>
+<rect x="320" y="1319.5" width="470" height="222.5" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="1355.5" x2="790" y2="1355.5" stroke="#2563EB" stroke-width="1.2"/>
+<text x="332.0" y="1333.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="778.0" y="1333.5" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >7 colonnes</text>
+<text x="555.0" y="1349.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >roles</text>
+<rect x="329" y="1364.0" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="338.5" y="1373.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="384.0" y="1374.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="754.0" y="1374.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="321" y="1379.5" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="329" y="1381.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="338.5" y="1390.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="384.0" y="1392.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="754.0" y="1392.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="384.0" y="1409.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >name</text>
+<text x="754.0" y="1409.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="321" y="1414.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="1427.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >code</text>
+<text x="754.0" y="1427.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="384.0" y="1444.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >description</text>
+<text x="754.0" y="1444.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="782.0" y="1444.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="321" y="1449.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="1462.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="754.0" y="1462.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="384.0" y="1479.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >updatedAt</text>
+<text x="754.0" y="1479.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="328" y1="1493.0" x2="782" y2="1493.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="332.0" y="1507.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (institutionId, code)</text>
+<text x="332.0" y="1519.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<rect x="320" y="716.5" width="470" height="275.0" rx="6" fill="#ffffff"/>
+<path d="M 320 722.5 Q 320 716.5 326 716.5 L 784 716.5 Q 790 716.5 790 722.5 L 790 752.5 L 320 752.5 Z" fill="#2563EB"/>
+<rect x="320" y="716.5" width="470" height="275.0" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="752.5" x2="790" y2="752.5" stroke="#2563EB" stroke-width="1.2"/>
+<text x="332.0" y="730.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="778.0" y="730.5" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >10 colonnes</text>
+<text x="555.0" y="746.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >sessions</text>
+<rect x="329" y="761.0" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="338.5" y="770.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="384.0" y="771.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="754.0" y="771.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="321" y="776.5" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="329" y="778.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="338.5" y="787.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="384.0" y="789.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >userId</text>
+<text x="754.0" y="789.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="329" y="796.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="338.5" y="805.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="384.0" y="806.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="754.0" y="806.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="782.0" y="806.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="321" y="811.5" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="329" y="813.5" width="15" height="12.5" rx="2.5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="336.5" y="822.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#5B21B6" font-weight="bold" text-anchor="middle" >U</text>
+<text x="384.0" y="824.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >tokenHash</text>
+<text x="754.0" y="824.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="384.0" y="841.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >expiresAt</text>
+<text x="754.0" y="841.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<rect x="321" y="846.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="859.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >revokedAt</text>
+<text x="754.0" y="859.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="782.0" y="859.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="384.0" y="876.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >ipAddress</text>
+<text x="754.0" y="876.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="782.0" y="876.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="321" y="881.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="894.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >userAgent</text>
+<text x="754.0" y="894.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="782.0" y="894.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="384.0" y="911.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >lastUsedAt</text>
+<text x="754.0" y="911.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="782.0" y="911.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="321" y="916.5" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="929.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="754.0" y="929.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="328" y1="942.5" x2="782" y2="942.5" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="332.0" y="956.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId, revokedAt)</text>
+<text x="332.0" y="969.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (userId, revokedAt, expiresAt)</text>
+<rect x="4270" y="340" width="470" height="412.5" rx="6" fill="#ffffff"/>
+<path d="M 4270 346 Q 4270 340 4276 340 L 4734 340 Q 4740 340 4740 346 L 4740 376 L 4270 376 Z" fill="#BE123C"/>
+<rect x="4270" y="340" width="470" height="412.5" rx="6" fill="none" stroke="#BE123C" stroke-width="1.5"/>
+<line x1="4270" y1="376" x2="4740" y2="376" stroke="#BE123C" stroke-width="1.2"/>
+<text x="4282.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="4728.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >15 colonnes</text>
+<text x="4505.0" y="369.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >transactions</text>
+<rect x="4279" y="384.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="4288.5" y="393.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="4334.0" y="395.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="4704.0" y="395.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="4271" y="400.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="4279" y="402.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="4288.5" y="411.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="4334.0" y="412.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >institutionId</text>
+<text x="4704.0" y="412.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="4279" y="419.5" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="4288.5" y="428.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="4334.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >compteEpargneId</text>
+<text x="4704.0" y="430.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="4271" y="435.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="4279" y="437.0" width="19" height="12.5" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="4288.5" y="446.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<text x="4334.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >agentId</text>
+<text x="4704.0" y="447.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<text x="4732.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="4334.0" y="465.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >reference</text>
+<text x="4704.0" y="465.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="4271" y="470.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="4334.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >idempotencyKey</text>
+<text x="4704.0" y="482.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="4334.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >type</text>
+<text x="4704.0" y="500.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >TransactionType</text>
+<rect x="4271" y="505.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="4334.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >amount</text>
+<text x="4704.0" y="517.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >decimal(15,2)</text>
+<text x="4334.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >balanceBefore</text>
+<text x="4704.0" y="535.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >decimal(15,2)</text>
+<text x="4732.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="4271" y="540.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="4334.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >balanceAfter</text>
+<text x="4704.0" y="552.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >decimal(15,2)</text>
+<text x="4732.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="4334.0" y="570.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >status</text>
+<text x="4704.0" y="570.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >TransactionStatus</text>
+<rect x="4271" y="575.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="4334.0" y="587.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >description</text>
+<text x="4704.0" y="587.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="4732.0" y="587.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="4334.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >operationDate</text>
+<text x="4704.0" y="605.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<rect x="4271" y="610.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="4334.0" y="622.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >syncedAt</text>
+<text x="4704.0" y="622.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="4732.0" y="622.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="4334.0" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="4704.0" y="640.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<line x1="4278" y1="653.5" x2="4732" y2="653.5" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="4282.0" y="667.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (institutionId, idempotencyKey)</text>
+<text x="4282.0" y="680.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >UQ (institutionId, reference)</text>
+<text x="4282.0" y="692.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (agentId)</text>
+<text x="4282.0" y="705.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (compteEpargneId)</text>
+<text x="4282.0" y="717.5" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (institutionId)</text>
+<text x="4282.0" y="730.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (operationDate)</text>
+<rect x="320" y="340" width="470" height="332.5" rx="6" fill="#ffffff"/>
+<path d="M 320 346 Q 320 340 326 340 L 784 340 Q 790 340 790 346 L 790 376 L 320 376 Z" fill="#2563EB"/>
+<rect x="320" y="340" width="470" height="332.5" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="376" x2="790" y2="376" stroke="#2563EB" stroke-width="1.2"/>
+<text x="332.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#ffffff" font-weight="bold" text-anchor="start" letter-spacing="1">TABLE</text>
+<text x="778.0" y="354.0" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" fill="#ffffff" font-weight="normal" text-anchor="end" >14 colonnes</text>
+<text x="555.0" y="369.5" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >users</text>
+<rect x="329" y="384.5" width="19" height="12.5" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="338.5" y="393.8" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<text x="384.0" y="395.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >id</text>
+<text x="754.0" y="395.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >uuid</text>
+<rect x="321" y="400.0" width="468" height="17.5" fill="#F8FAFC"/>
+<rect x="329" y="402.0" width="15" height="12.5" rx="2.5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="336.5" y="411.3" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#5B21B6" font-weight="bold" text-anchor="middle" >U</text>
+<text x="384.0" y="412.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >email</text>
+<text x="754.0" y="412.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="384.0" y="430.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >passwordHash</text>
+<text x="754.0" y="430.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="321" y="435.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="447.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >firstName</text>
+<text x="754.0" y="447.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="384.0" y="465.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >lastName</text>
+<text x="754.0" y="465.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<rect x="321" y="470.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >phone</text>
+<text x="754.0" y="482.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >text</text>
+<text x="782.0" y="482.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="384.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >platformRole</text>
+<text x="754.0" y="500.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >PlatformRole</text>
+<text x="782.0" y="500.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="321" y="505.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="517.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >status</text>
+<text x="754.0" y="517.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >UserStatus</text>
+<text x="384.0" y="535.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >createdAt</text>
+<text x="754.0" y="535.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<rect x="321" y="540.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="552.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >updatedAt</text>
+<text x="754.0" y="552.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="384.0" y="570.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >failedLoginAttempts</text>
+<text x="754.0" y="570.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >integer</text>
+<rect x="321" y="575.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="587.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >lastLoginAt</text>
+<text x="754.0" y="587.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="782.0" y="587.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<text x="384.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >lockedUntil</text>
+<text x="754.0" y="605.0" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >timestamp</text>
+<text x="782.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#94A3B8" font-weight="normal" text-anchor="end" >NULL</text>
+<rect x="321" y="610.0" width="468" height="17.5" fill="#F8FAFC"/>
+<text x="384.0" y="622.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.9" fill="#0f172a" font-weight="normal" text-anchor="start" >mustChangePassword</text>
+<text x="754.0" y="622.5" font-family="Consolas, 'Courier New', monospace" font-size="9.9" fill="#0369A1" font-weight="normal" text-anchor="end" >boolean</text>
+<line x1="328" y1="636.0" x2="782" y2="636.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="332.0" y="650.0" font-family="Consolas, 'Courier New', monospace" font-size="9.4" fill="#64748b" font-weight="normal" text-anchor="start" >IDX (status)</text>
+<rect x="60" y="1816.0" width="6620" height="142" rx="10" fill="#ffffff" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="84.0" y="1838.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" text-anchor="start" >Légende</text>
+<rect x="84" y="1848.0" width="22" height="13" rx="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="95.0" y="1858.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#92400E" font-weight="bold" text-anchor="middle" >PK</text>
+<rect x="112" y="1848.0" width="22" height="13" rx="2.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="123.0" y="1858.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#1E3A8A" font-weight="bold" text-anchor="middle" >FK</text>
+<rect x="140" y="1848.0" width="16" height="13" rx="2.5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="148.0" y="1858.0" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#5B21B6" font-weight="bold" text-anchor="middle" >U</text>
+<text x="166.0" y="1858.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#334155" font-weight="normal" text-anchor="start" >PK clé primaire · FK clé étrangère · U index unique simple · NULL colonne nullable (les autres sont NOT NULL). Index composites (UQ) et index simples (IDX) listés en pied de table.</text>
+<line x1="84" y1="1884.0" x2="140" y2="1884.0" stroke="#0F766E" stroke-width="1.5"/>
+<line x1="126" y1="1878.0" x2="140" y2="1884.0" stroke="#0F766E" stroke-width="1.5"/><line x1="126" y1="1884.0" x2="140" y2="1884.0" stroke="#0F766E" stroke-width="1.5"/><line x1="126" y1="1890.0" x2="140" y2="1884.0" stroke="#0F766E" stroke-width="1.5"/>
+<circle cx="118" cy="1884.0" r="3.4" fill="#ffffff" stroke="#0F766E" stroke-width="1.4"/>
+<text x="150.0" y="1888.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#334155" font-weight="normal" text-anchor="start" >Clé étrangère : patte d&#x27;oie côté table enfant (0..* ou 0..1) ; barre côté parent obligatoire (1), cercle côté parent optionnel (0..1) ; infobulle = contrainte FK, actions ON UPDATE / ON DELETE.</text>
+<line x1="84" y1="1908.0" x2="112" y2="1908.0" stroke="#0F766E" stroke-width="1.5"/><line x1="104" y1="1908.0" x2="112" y2="1908.0" stroke="#0F766E" stroke-width="1.5"/><line x1="104" y1="1903.0" x2="104" y2="1913.0" stroke="#0F766E" stroke-width="1.5"/>
+<text x="150.0" y="1912.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#334155" font-weight="normal" text-anchor="start" >Cercle côté parent optionnel (0..1) ; barre = parent obligatoire (1). Les cardinalités et rôles sont écrits aux deux extrémités, près de la table concernée.</text>
+<text x="84.0" y="1936.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#334155" font-weight="normal" text-anchor="start" >Toutes les clés étrangères sont en ON UPDATE CASCADE ; ON DELETE : CASCADE uniquement sessions.userId → users.id, SET NULL pour 12 FK, RESTRICT pour les 17 autres. Courbe/orthogonal : 30 relations, 30 contraintes FK réelles.</text>
+<text x="84.0" y="1948.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#64748b" font-weight="normal" text-anchor="start" >Lecture : chaque boîte est une table physique réelle (schéma public) avec ses colonnes dans l&#x27;ordre physique PostgreSQL ; chaque ligne de relation correspond à une contrainte FOREIGN KEY de pg_constraint (nom exact dans l&#x27;infobulle et dans specification_physique.md).</text>
+</svg>

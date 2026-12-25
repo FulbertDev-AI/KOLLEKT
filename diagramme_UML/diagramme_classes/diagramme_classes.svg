@@ -1,0 +1,943 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6660" height="3283" viewBox="0 0 6660 3283" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<marker id="tri" markerWidth="16" markerHeight="16" refX="2" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M2,2 L16,8 L2,14 Z" fill="#ffffff" stroke="#334155" stroke-width="1.6"/></marker>
+
+</defs>
+<rect x="0" y="0" width="6660" height="3283" fill="#F8FAFC"/>
+<rect x="0" y="260" width="6660" height="1422" fill="#FFFFFF" opacity="0.65"/>
+<rect x="0" y="1732" width="6660" height="1421" fill="#FFFFFF" opacity="0.65"/>
+<line x1="0" y1="1732" x2="6660" y2="1732" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="60.0" y="42.0" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#0f172a" font-weight="bold" text-anchor="start" >KOLLEKT — Diagramme de classes UML</text>
+<text x="60.0" y="66.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start" >Modèle logique dérivé du code réel : 16 entités persistées (Prisma), 21 modules de service, 2 classes techniques — 39 classes, 30 associations, 1 composition, 1 généralisation, 21 dépendances</text>
+<text x="6600.0" y="42.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#64748b" font-weight="normal" text-anchor="end" >Sources : backend/prisma/schema.prisma, backend/src/services/*.ts, backend/src/middlewares/errorHandler.ts</text>
+<text x="6600.0" y="60.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#64748b" font-weight="normal" text-anchor="end" >Types des opérations : déclarations .d.ts émises par tsc (aucune modification du projet)</text>
+<text x="46" y="994" transform="rotate(-90 46 994)" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#64748b" text-anchor="middle">ENTITÉS PERSISTÉES — 16 MODÈLES PRISMA (178 ATTRIBUTS = 178 COLONNES)</text>
+<text x="46" y="2444" transform="rotate(-90 46 2444)" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#64748b" text-anchor="middle">SERVICES APPLICATIFS — 21 MODULES, 90 FONCTIONS EXPORTÉES (OPÉRATIONS STATIQUES)</text>
+<rect x="320" y="290" width="211" height="24" rx="12" fill="#EEF4FF" stroke="#2563EB" stroke-width="1.2"/>
+<circle cx="333" cy="302" r="4.5" fill="#2563EB"/>
+<text x="344.0" y="306.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#2563EB" font-weight="bold" text-anchor="start" >Authentification &amp; utilisateurs</text>
+<rect x="1100" y="290" width="150" height="24" rx="12" fill="#ECFDF5" stroke="#0F766E" stroke-width="1.2"/>
+<circle cx="1113" cy="302" r="4.5" fill="#0F766E"/>
+<text x="1124.0" y="306.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#0F766E" font-weight="bold" text-anchor="start" >Institutions</text>
+<rect x="1880" y="290" width="150" height="24" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.2"/>
+<circle cx="1893" cy="302" r="4.5" fill="#B45309"/>
+<text x="1904.0" y="306.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#B45309" font-weight="bold" text-anchor="start" >Agences &amp; agents</text>
+<rect x="2660" y="290" width="150" height="24" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.2"/>
+<circle cx="2673" cy="302" r="4.5" fill="#7C3AED"/>
+<text x="2684.0" y="306.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#7C3AED" font-weight="bold" text-anchor="start" >Épargnants</text>
+<rect x="3440" y="290" width="204" height="24" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.2"/>
+<circle cx="3453" cy="302" r="4.5" fill="#0369A1"/>
+<text x="3464.0" y="306.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#0369A1" font-weight="bold" text-anchor="start" >Produits &amp; comptes d&#x27;épargne</text>
+<rect x="4220" y="290" width="165" height="24" rx="12" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.2"/>
+<circle cx="4233" cy="302" r="4.5" fill="#BE123C"/>
+<text x="4244.0" y="306.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#BE123C" font-weight="bold" text-anchor="start" >Opérations financières</text>
+<rect x="5000" y="290" width="150" height="24" rx="12" fill="#F7FEE7" stroke="#4D7C0F" stroke-width="1.2"/>
+<circle cx="5013" cy="302" r="4.5" fill="#4D7C0F"/>
+<text x="5024.0" y="306.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#4D7C0F" font-weight="bold" text-anchor="start" >Notifications</text>
+<rect x="5780" y="290" width="150" height="24" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="1.2"/>
+<circle cx="5793" cy="302" r="4.5" fill="#475569"/>
+<text x="5804.0" y="306.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="bold" text-anchor="start" >Audit &amp; technique</text>
+<rect x="260" y="1754" width="620" height="3" rx="1.5" fill="#2563EB" opacity="0.85"/>
+<text x="264.0" y="1770.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2563EB" font-weight="bold" text-anchor="start" >Authentification &amp; utilisateurs — services</text>
+<rect x="1040" y="1754" width="620" height="3" rx="1.5" fill="#0F766E" opacity="0.85"/>
+<text x="1044.0" y="1770.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#0F766E" font-weight="bold" text-anchor="start" >Institutions — services</text>
+<rect x="1820" y="1754" width="620" height="3" rx="1.5" fill="#B45309" opacity="0.85"/>
+<text x="1824.0" y="1770.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#B45309" font-weight="bold" text-anchor="start" >Agences &amp; agents — services</text>
+<rect x="2600" y="1754" width="620" height="3" rx="1.5" fill="#7C3AED" opacity="0.85"/>
+<text x="2604.0" y="1770.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#7C3AED" font-weight="bold" text-anchor="start" >Épargnants — services</text>
+<rect x="3380" y="1754" width="620" height="3" rx="1.5" fill="#0369A1" opacity="0.85"/>
+<text x="3384.0" y="1770.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#0369A1" font-weight="bold" text-anchor="start" >Produits &amp; comptes d&#x27;épargne — services</text>
+<rect x="4160" y="1754" width="620" height="3" rx="1.5" fill="#BE123C" opacity="0.85"/>
+<text x="4164.0" y="1770.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#BE123C" font-weight="bold" text-anchor="start" >Opérations financières — services</text>
+<text x="4944.0" y="1770.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#4D7C0F" font-weight="bold" text-anchor="start" >Notifications — aucun service applicatif</text>
+<rect x="5720" y="1754" width="620" height="3" rx="1.5" fill="#475569" opacity="0.85"/>
+<text x="5724.0" y="1770.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="bold" text-anchor="start" >Audit &amp; technique — services</text>
+<path d="M 1560.0 833.5 L 1695.0 833.5 L 1695.0 456.0 L 1880.0 456.0" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1100.0 1068.5 L 897.0 1068.5 L 897.0 1365.5 L 780.0 1365.5" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1100.0 1115.5 L 906.0 1115.5 L 906.0 1589.5 L 780.0 1589.5" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 320.0 610.6 L 126.0 610.6 L 126.0 1564.2 L 320.0 1564.2" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 320.0 1365.5 L 108.0 1365.5 L 108.0 1614.8 L 320.0 1614.8" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1560.0 532.0 L 1704.0 532.0 L 1704.0 1021.5 L 1560.0 1021.5" fill="none" stroke="#0F766E" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 320.0 532.9 L 108.0 532.9 L 108.0 832.0 L 320.0 832.0" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1100.0 974.5 L 915.0 974.5 L 915.0 832.0 L 780.0 832.0" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 320.0 571.7 L 117.0 571.7 L 117.0 1113.0 L 320.0 1113.0" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1100.0 1021.5 L 888.0 1021.5 L 888.0 1113.0 L 780.0 1113.0" fill="none" stroke="#2563EB" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 780.0 494.0 L 915.0 494.0 L 915.0 532.0 L 1100.0 532.0" fill="none" stroke="#0F766E" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 320.0 494.0 L 108.0 494.0 L 108.0 248.0 L 2448.0 248.0 L 2448.0 746.5 L 2340.0 746.5" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1560.0 1068.5 L 1713.0 1068.5 L 1713.0 746.5 L 1880.0 746.5" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 2340.0 456.0 L 2475.0 456.0 L 2475.0 687.5 L 2340.0 687.5" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 320.0 455.1 L 117.0 455.1 L 117.0 178.0 L 3228.0 178.0 L 3228.0 406.5 L 3120.0 406.5" fill="none" stroke="#7C3AED" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1560.0 974.5 L 1668.0 974.5 L 1668.0 262.0 L 3237.0 262.0 L 3237.0 503.5 L 3120.0 503.5" fill="none" stroke="#7C3AED" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1560.0 880.5 L 1677.0 880.5 L 1677.0 220.0 L 4008.0 220.0 L 4008.0 533.5 L 3900.0 533.5" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 3900.0 416.5 L 4026.0 416.5 L 4026.0 726.0 L 3900.0 726.0" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1100.0 927.5 L 888.0 927.5 L 888.0 192.0 L 4017.0 192.0 L 4017.0 786.0 L 3900.0 786.0" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 3120.0 600.5 L 3237.0 600.5 L 3237.0 1081.2 L 3440.0 1081.2" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 3440.0 475.0 L 3228.0 475.0 L 3228.0 973.8 L 3440.0 973.8" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1560.0 1115.5 L 1668.0 1115.5 L 1668.0 1710.0 L 4008.0 1710.0 L 4008.0 1081.2 L 3900.0 1081.2" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 3900.0 973.8 L 4035.0 973.8 L 4035.0 503.5 L 4220.0 503.5" fill="none" stroke="#BE123C" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1100.0 880.5 L 897.0 880.5 L 897.0 164.0 L 4788.0 164.0 L 4788.0 576.2 L 4680.0 576.2" fill="none" stroke="#BE123C" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 2340.0 805.5 L 2457.0 805.5 L 2457.0 234.0 L 4797.0 234.0 L 4797.0 430.8 L 4680.0 430.8" fill="none" stroke="#BE123C" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1560.0 927.5 L 1686.0 927.5 L 1686.0 150.0 L 5568.0 150.0 L 5568.0 553.0 L 5460.0 553.0" fill="none" stroke="#4D7C0F" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 320.0 416.3 L 126.0 416.3 L 126.0 122.0 L 5577.0 122.0 L 5577.0 397.0 L 5460.0 397.0" fill="none" stroke="#4D7C0F" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 2660.0 503.5 L 2466.0 503.5 L 2466.0 206.0 L 5586.0 206.0 L 5586.0 475.0 L 5460.0 475.0" fill="none" stroke="#4D7C0F" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 1100.0 833.5 L 906.0 833.5 L 906.0 136.0 L 6348.0 136.0 L 6348.0 490.8 L 6240.0 490.8" fill="none" stroke="#475569" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 320.0 377.4 L 135.0 377.4 L 135.0 108.0 L 6357.0 108.0 L 6357.0 402.2 L 6240.0 402.2" fill="none" stroke="#475569" stroke-width="1.35" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M 320.0 532.9 L 312.0 527.9 L 304.0 532.9 L 312.0 537.9 Z" fill="#2563EB" stroke="#2563EB" stroke-width="1"/>
+<path d="M 304.0 532.9 L 108.0 532.9 L 108.0 832.0 L 320.0 832.0" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linejoin="round"/>
+<line x1="6030.0" y1="1926.0" x2="6030.0" y2="1912.0" stroke="#334155" stroke-width="1.8"/>
+<path d="M 6030.0 1898.0 L 6021.0 1914.0 L 6039.0 1914.0 Z" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+<rect x="1565.0" y="816.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1567.0" y="826.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1577.1" y="826.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="1814.3" y="439.0" width="60.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1873.0" y="449.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="1852.0" y="449.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">agences</text>
+<rect x="1031.4" y="1051.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1093.0" y="1061.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="1082.9" y="1061.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="785.0" y="1348.5" width="48.3" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="787.0" y="1358.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="808.0" y="1358.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">roles</text>
+<rect x="1031.4" y="1098.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1093.0" y="1108.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="1082.9" y="1108.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="785.0" y="1572.5" width="68.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="787.0" y="1582.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="808.0" y="1582.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">adhesions</text>
+<rect x="251.4" y="593.6" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="603.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="302.9" y="603.6" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="246.3" y="1547.2" width="68.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="1557.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="292.0" y="1557.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">adhesions</text>
+<rect x="282.7" y="1348.5" width="32.3" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="1358.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="302.9" y="1358.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">role</text>
+<rect x="246.3" y="1597.8" width="68.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="1607.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="292.0" y="1607.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">adhesions</text>
+<rect x="1565.0" y="515.0" width="64.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1567.0" y="525.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="1588.0" y="525.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">demande</text>
+<rect x="1565.0" y="1004.5" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1567.0" y="1014.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="1588.0" y="1014.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="233.4" y="515.9" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="295.0" y="525.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="284.9" y="525.9" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="251.4" y="815.0" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="825.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="292.0" y="825.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">sessions</text>
+<rect x="1020.5" y="957.5" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1093.0" y="967.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="1072.0" y="967.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="785.0" y="815.0" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="787.0" y="825.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="808.0" y="825.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">sessions</text>
+<rect x="240.5" y="554.7" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="564.7" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="292.0" y="564.7" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="241.2" y="1096.0" width="73.8" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="1106.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="292.0" y="1106.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">tentatives</text>
+<rect x="1020.5" y="1004.5" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1093.0" y="1014.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="1072.0" y="1014.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="785.0" y="1096.0" width="73.8" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="787.0" y="1106.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="808.0" y="1106.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">tentatives</text>
+<rect x="785.0" y="477.0" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="787.0" y="487.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="808.0" y="487.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">decideur</text>
+<rect x="1025.7" y="515.0" width="69.3" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1093.0" y="525.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="1072.0" y="525.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">demandes</text>
+<rect x="251.4" y="477.0" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="487.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="302.9" y="487.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="2345.0" y="729.5" width="55.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2347.0" y="739.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="2368.0" y="739.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">agents</text>
+<rect x="1565.0" y="1051.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1567.0" y="1061.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1577.1" y="1061.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="1819.4" y="729.5" width="55.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1873.0" y="739.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="1852.0" y="739.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">agents</text>
+<rect x="2345.0" y="439.0" width="55.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2347.0" y="449.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="2368.0" y="449.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">agence</text>
+<rect x="2345.0" y="670.5" width="55.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2347.0" y="680.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="2368.0" y="680.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">agents</text>
+<rect x="240.5" y="438.1" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="448.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="292.0" y="448.1" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="3125.0" y="389.5" width="51.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3127.0" y="399.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="3148.0" y="399.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">profil</text>
+<rect x="1565.0" y="957.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1567.0" y="967.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1577.1" y="967.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="3125.0" y="486.5" width="76.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3127.0" y="496.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3148.0" y="496.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">epargnants</text>
+<rect x="1565.0" y="863.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1567.0" y="873.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1577.1" y="873.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="3905.0" y="516.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3907.0" y="526.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3928.0" y="526.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">produits</text>
+<rect x="3905.0" y="399.5" width="47.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3907.0" y="409.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="3917.1" y="409.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">produit</text>
+<rect x="3905.0" y="709.0" width="50.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3907.0" y="719.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3928.0" y="719.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">jours</text>
+<rect x="1031.4" y="910.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1093.0" y="920.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="1082.9" y="920.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="3905.0" y="769.0" width="50.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3907.0" y="779.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3928.0" y="779.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">jours</text>
+<rect x="3125.0" y="583.5" width="60.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3127.0" y="593.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="3137.1" y="593.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">epargnant</text>
+<rect x="3370.8" y="1064.2" width="64.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3433.0" y="1074.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="3412.0" y="1074.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">comptes</text>
+<rect x="3387.4" y="458.0" width="47.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3433.0" y="468.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="3422.9" y="468.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">produit</text>
+<rect x="3370.8" y="956.8" width="64.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3433.0" y="966.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="3412.0" y="966.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">comptes</text>
+<rect x="1565.0" y="1098.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1567.0" y="1108.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1577.1" y="1108.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="3905.0" y="1064.2" width="64.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3907.0" y="1074.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="3928.0" y="1074.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">comptes</text>
+<rect x="3905.0" y="956.8" width="48.2" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="3907.0" y="966.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="3917.1" y="966.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">compte</text>
+<rect x="4131.0" y="486.5" width="84.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="4213.0" y="496.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..*</text>
+<text x="4192.0" y="496.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">transactions</text>
+<rect x="1031.4" y="863.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1093.0" y="873.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">1</text>
+<text x="1082.9" y="873.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="4685.0" y="559.2" width="84.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="4687.0" y="569.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="4708.0" y="569.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">transactions</text>
+<rect x="2345.0" y="788.5" width="50.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2347.0" y="798.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..1</text>
+<text x="2368.0" y="798.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">agent</text>
+<rect x="4685.0" y="413.8" width="84.0" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="4687.0" y="423.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="4708.0" y="423.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">transactions</text>
+<rect x="1565.0" y="910.5" width="63.6" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1567.0" y="920.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">1</text>
+<text x="1577.1" y="920.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">institution</text>
+<rect x="5465.0" y="536.0" width="84.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="5467.0" y="546.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="5488.0" y="546.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">notifications</text>
+<rect x="240.5" y="399.3" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="409.3" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="292.0" y="409.3" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="5465.0" y="380.0" width="84.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="5467.0" y="390.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="5488.0" y="390.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">notifications</text>
+<rect x="2584.1" y="486.5" width="70.9" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="2653.0" y="496.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="2632.0" y="496.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">epargnant</text>
+<rect x="5465.0" y="458.0" width="84.7" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="5467.0" y="468.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="5488.0" y="468.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">notifications</text>
+<rect x="1020.5" y="816.5" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="1093.0" y="826.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="1072.0" y="826.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">institution</text>
+<rect x="6245.0" y="473.8" width="58.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="6247.0" y="483.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="6268.0" y="483.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">journal</text>
+<rect x="240.5" y="360.4" width="74.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="313.0" y="370.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="end">0..1</text>
+<text x="292.0" y="370.4" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="end" font-style="italic">utilisateur</text>
+<rect x="6245.0" y="385.2" width="58.5" height="14" fill="#ffffff" opacity="0.9" rx="2"/>
+<text x="6247.0" y="395.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#b91c1c" text-anchor="start">0..*</text>
+<text x="6268.0" y="395.2" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#0f172a" text-anchor="start" font-style="italic">journal</text>
+<g><rect x="320" y="324" width="460" height="330" rx="6" fill="#ffffff"/></g>
+<path d="M 320 330 Q 320 324 326 324 L 774 324 Q 780 324 780 330 L 780 372 L 320 372 Z" fill="#2563EB"/>
+<rect x="320" y="324" width="460" height="330" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="372" x2="780" y2="372" stroke="#2563EB" stroke-width="1.2"/>
+<text x="550.0" y="339.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table users</text>
+<text x="550.0" y="360.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >User</text>
+<text x="334" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="334" y="409" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">email</tspan><tspan fill="#0369a1">: string</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {U}</tspan></text>
+<text x="334" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">passwordHash</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="334" y="447" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">firstName</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="334" y="466" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">lastName</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="334.0" y="485.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ phone: string [0..1]</text>
+<text x="334.0" y="504.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ platformRole: PlatformRole [0..1]</text>
+<text x="334" y="523" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">status</tspan><tspan fill="#0369a1">: UserStatus</tspan></text>
+<text x="334" y="542" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">failedLoginAttempts</tspan><tspan fill="#0369a1">: int</tspan></text>
+<text x="334.0" y="561.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ lockedUntil: DateTime [0..1]</text>
+<text x="334.0" y="580.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ lastLoginAt: DateTime [0..1]</text>
+<text x="334" y="599" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">mustChangePassword</tspan><tspan fill="#0369a1">: boolean</tspan></text>
+<text x="334" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="334" y="637" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">updatedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="320" y="700" width="460" height="254" rx="6" fill="#ffffff"/></g>
+<path d="M 320 706 Q 320 700 326 700 L 774 700 Q 780 700 780 706 L 780 748 L 320 748 Z" fill="#2563EB"/>
+<rect x="320" y="700" width="460" height="254" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="748" x2="780" y2="748" stroke="#2563EB" stroke-width="1.2"/>
+<text x="550.0" y="715.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table sessions</text>
+<text x="550.0" y="736.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >Session</text>
+<text x="334" y="766" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="334" y="785" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">userId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="334.0" y="804.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ institutionId: UUID [0..1] {FK}</text>
+<text x="334" y="823" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">tokenHash</tspan><tspan fill="#0369a1">: string</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {U}</tspan></text>
+<text x="334" y="842" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">expiresAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="334.0" y="861.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ revokedAt: DateTime [0..1]</text>
+<text x="334.0" y="880.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ ipAddress: string [0..1]</text>
+<text x="334.0" y="899.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ userAgent: string [0..1]</text>
+<text x="334.0" y="918.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ lastUsedAt: DateTime [0..1]</text>
+<text x="334" y="937" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="320" y="1000" width="460" height="216" rx="6" fill="#ffffff"/></g>
+<path d="M 320 1006 Q 320 1000 326 1000 L 774 1000 Q 780 1000 780 1006 L 780 1048 L 320 1048 Z" fill="#2563EB"/>
+<rect x="320" y="1000" width="460" height="216" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="1048" x2="780" y2="1048" stroke="#2563EB" stroke-width="1.2"/>
+<text x="550.0" y="1015.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table authentication_attempts</text>
+<text x="550.0" y="1036.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >AuthenticationAttempt</text>
+<text x="334" y="1066" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="334.0" y="1085.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ institutionId: UUID [0..1] {FK}</text>
+<text x="334.0" y="1104.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ userId: UUID [0..1] {FK}</text>
+<text x="334" y="1123" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">identifierFingerprint</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="334" y="1142" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">success</tspan><tspan fill="#0369a1">: boolean</tspan></text>
+<text x="334.0" y="1161.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ ipAddress: string [0..1]</text>
+<text x="334.0" y="1180.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ userAgent: string [0..1]</text>
+<text x="334" y="1199" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="320" y="1262" width="460" height="197" rx="6" fill="#ffffff"/></g>
+<path d="M 320 1268 Q 320 1262 326 1262 L 774 1262 Q 780 1262 780 1268 L 780 1310 L 320 1310 Z" fill="#2563EB"/>
+<rect x="320" y="1262" width="460" height="197" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="1310" x2="780" y2="1310" stroke="#2563EB" stroke-width="1.2"/>
+<text x="550.0" y="1277.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table roles</text>
+<text x="550.0" y="1298.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >Role</text>
+<text x="334" y="1328" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="334" y="1347" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="334" y="1366" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">name</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="334" y="1385" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">code</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="334.0" y="1404.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ description: string [0..1]</text>
+<text x="334" y="1423" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="334" y="1442" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">updatedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="320" y="1505" width="460" height="159" rx="6" fill="#ffffff"/></g>
+<path d="M 320 1511 Q 320 1505 326 1505 L 774 1505 Q 780 1505 780 1511 L 780 1553 L 320 1553 Z" fill="#2563EB"/>
+<rect x="320" y="1505" width="460" height="159" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="320" y1="1553" x2="780" y2="1553" stroke="#2563EB" stroke-width="1.2"/>
+<text x="550.0" y="1520.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table institution_users</text>
+<text x="550.0" y="1541.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >InstitutionUser</text>
+<text x="334" y="1571" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="334" y="1590" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">userId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="334" y="1609" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="334" y="1628" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">roleId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="334" y="1647" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="1100" y="324" width="460" height="406" rx="6" fill="#ffffff"/></g>
+<path d="M 1100 330 Q 1100 324 1106 324 L 1554 324 Q 1560 324 1560 330 L 1560 372 L 1100 372 Z" fill="#0F766E"/>
+<rect x="1100" y="324" width="460" height="406" rx="6" fill="none" stroke="#0F766E" stroke-width="1.5"/>
+<line x1="1100" y1="372" x2="1560" y2="372" stroke="#0F766E" stroke-width="1.2"/>
+<text x="1330.0" y="339.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table demandes_inscription</text>
+<text x="1330.0" y="360.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >DemandeInscription</text>
+<text x="1114" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="1114" y="409" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">denomination</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1114.0" y="428.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ sigle: string [0..1]</text>
+<text x="1114" y="447" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">adresse</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1114" y="466" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">ville</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1114.0" y="485.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ pays: string [0..1]</text>
+<text x="1114" y="504" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">emailContact</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1114" y="523" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">telephoneContact</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1114" y="542" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">nomResponsable</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1114.0" y="561.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ fonctionResponsable: string [0..1]</text>
+<text x="1114.0" y="580.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ siteWeb: string [0..1]</text>
+<text x="1114.0" y="599.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ message: string [0..1]</text>
+<text x="1114" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">statut</tspan><tspan fill="#0369a1">: RegistrationStatus</tspan></text>
+<text x="1114.0" y="637.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ dateDecision: DateTime [0..1]</text>
+<text x="1114.0" y="656.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ motifRejet: string [0..1]</text>
+<text x="1114.0" y="675.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ decidedByUserId: UUID [0..1] {FK}</text>
+<text x="1114" y="694" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="1114" y="713" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">updatedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="1100" y="776" width="460" height="387" rx="6" fill="#ffffff"/></g>
+<path d="M 1100 782 Q 1100 776 1106 776 L 1554 776 Q 1560 776 1560 782 L 1560 824 L 1100 824 Z" fill="#0F766E"/>
+<rect x="1100" y="776" width="460" height="387" rx="6" fill="none" stroke="#0F766E" stroke-width="1.5"/>
+<line x1="1100" y1="824" x2="1560" y2="824" stroke="#0F766E" stroke-width="1.2"/>
+<text x="1330.0" y="791.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table institutions</text>
+<text x="1330.0" y="812.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >Institution</text>
+<text x="1114" y="842" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="1114.0" y="861.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ demandeInscriptionId: UUID [0..1] {FK,U}</text>
+<text x="1114" y="880" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">name</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1114" y="899" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">slug</tspan><tspan fill="#0369a1">: string</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {U}</tspan></text>
+<text x="1114" y="918" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">email</tspan><tspan fill="#0369a1">: string</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {U}</tspan></text>
+<text x="1114.0" y="937.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ phone: string [0..1]</text>
+<text x="1114.0" y="956.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ address: string [0..1]</text>
+<text x="1114.0" y="975.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ city: string [0..1]</text>
+<text x="1114.0" y="994.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ logoUrl: string [0..1]</text>
+<text x="1114.0" y="1013.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ primaryColor: string [0..1]</text>
+<text x="1114.0" y="1032.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ commercialName: string [0..1]</text>
+<text x="1114.0" y="1051.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ secondaryColor: string [0..1]</text>
+<text x="1114.0" y="1070.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ accentColor: string [0..1]</text>
+<text x="1114.0" y="1089.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ backgroundColor: string [0..1]</text>
+<text x="1114" y="1108" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">status</tspan><tspan fill="#0369a1">: InstitutionStatus</tspan></text>
+<text x="1114" y="1127" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="1114" y="1146" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">updatedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="1880" y="324" width="460" height="254" rx="6" fill="#ffffff"/></g>
+<path d="M 1880 330 Q 1880 324 1886 324 L 2334 324 Q 2340 324 2340 330 L 2340 372 L 1880 372 Z" fill="#B45309"/>
+<rect x="1880" y="324" width="460" height="254" rx="6" fill="none" stroke="#B45309" stroke-width="1.5"/>
+<line x1="1880" y1="372" x2="2340" y2="372" stroke="#B45309" stroke-width="1.2"/>
+<text x="2110.0" y="339.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table agences</text>
+<text x="2110.0" y="360.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >Agence</text>
+<text x="1894" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="1894" y="409" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="1894" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">name</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1894" y="447" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">code</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1894.0" y="466.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ address: string [0..1]</text>
+<text x="1894.0" y="485.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ city: string [0..1]</text>
+<text x="1894.0" y="504.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ phone: string [0..1]</text>
+<text x="1894" y="523" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">isActive</tspan><tspan fill="#0369a1">: boolean</tspan></text>
+<text x="1894" y="542" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="1894" y="561" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">updatedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="1880" y="624" width="460" height="235" rx="6" fill="#ffffff"/></g>
+<path d="M 1880 630 Q 1880 624 1886 624 L 2334 624 Q 2340 624 2340 630 L 2340 672 L 1880 672 Z" fill="#B45309"/>
+<rect x="1880" y="624" width="460" height="235" rx="6" fill="none" stroke="#B45309" stroke-width="1.5"/>
+<line x1="1880" y1="672" x2="2340" y2="672" stroke="#B45309" stroke-width="1.2"/>
+<text x="2110.0" y="639.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table agents</text>
+<text x="2110.0" y="660.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >Agent</text>
+<text x="1894" y="690" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="1894" y="709" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="1894" y="728" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">userId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="1894.0" y="747.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ agenceId: UUID [0..1] {FK}</text>
+<text x="1894" y="766" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">matricule</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="1894.0" y="785.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ address: string [0..1]</text>
+<text x="1894" y="804" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">status</tspan><tspan fill="#0369a1">: AgentStatus</tspan></text>
+<text x="1894" y="823" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="1894" y="842" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">updatedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="2660" y="324" width="460" height="349" rx="6" fill="#ffffff"/></g>
+<path d="M 2660 330 Q 2660 324 2666 324 L 3114 324 Q 3120 324 3120 330 L 3120 372 L 2660 372 Z" fill="#7C3AED"/>
+<rect x="2660" y="324" width="460" height="349" rx="6" fill="none" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="2660" y1="372" x2="3120" y2="372" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="2890.0" y="339.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table epargnants</text>
+<text x="2890.0" y="360.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >Epargnant</text>
+<text x="2674" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="2674" y="409" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="2674.0" y="428.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ userId: UUID [0..1] {FK,U}</text>
+<text x="2674" y="447" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">clientCode</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="2674" y="466" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">firstName</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="2674" y="485" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">lastName</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="2674" y="504" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">phone</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="2674.0" y="523.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ address: string [0..1]</text>
+<text x="2674.0" y="542.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ city: string [0..1]</text>
+<text x="2674" y="561" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">status</tspan><tspan fill="#0369a1">: SaverStatus</tspan></text>
+<text x="2674.0" y="580.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ pinHash: string [0..1]</text>
+<text x="2674.0" y="599.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ pinUpdatedAt: DateTime [0..1]</text>
+<text x="2674" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">pinMustChange</tspan><tspan fill="#0369a1">: boolean</tspan></text>
+<text x="2674" y="637" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="2674" y="656" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">updatedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="3440" y="324" width="460" height="292" rx="6" fill="#ffffff"/></g>
+<path d="M 3440 330 Q 3440 324 3446 324 L 3894 324 Q 3900 324 3900 330 L 3900 372 L 3440 372 Z" fill="#0369A1"/>
+<rect x="3440" y="324" width="460" height="292" rx="6" fill="none" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3440" y1="372" x2="3900" y2="372" stroke="#0369A1" stroke-width="1.2"/>
+<text x="3670.0" y="339.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table produits_epargne</text>
+<text x="3670.0" y="360.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >ProduitEpargne</text>
+<text x="3454" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="3454" y="409" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="3454" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">name</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="3454" y="447" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">code</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="3454" y="466" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">category</tspan><tspan fill="#0369a1">: ProductCategory</tspan></text>
+<text x="3454" y="485" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">frequency</tspan><tspan fill="#0369a1">: CollectionFrequency</tspan></text>
+<text x="3454.0" y="504.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ minAmount: Decimal(15,2) [0..1]</text>
+<text x="3454.0" y="523.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ maxAmount: Decimal(15,2) [0..1]</text>
+<text x="3454.0" y="542.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ description: string [0..1]</text>
+<text x="3454" y="561" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">status</tspan><tspan fill="#0369a1">: ProductStatus</tspan></text>
+<text x="3454" y="580" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="3454" y="599" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">updatedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="3440" y="662" width="460" height="178" rx="6" fill="#ffffff"/></g>
+<path d="M 3440 668 Q 3440 662 3446 662 L 3894 662 Q 3900 662 3900 668 L 3900 710 L 3440 710 Z" fill="#0369A1"/>
+<rect x="3440" y="662" width="460" height="178" rx="6" fill="none" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3440" y1="710" x2="3900" y2="710" stroke="#0369A1" stroke-width="1.2"/>
+<text x="3670.0" y="677.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table jours_collecte</text>
+<text x="3670.0" y="698.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >JourCollecte</text>
+<text x="3454" y="728" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="3454" y="747" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="3454" y="766" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">produitId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="3454" y="785" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">dayOfWeek</tspan><tspan fill="#0369a1">: int</tspan></text>
+<text x="3454.0" y="804.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ collectionTime: string [0..1]</text>
+<text x="3454" y="823" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="3440" y="886" width="460" height="273" rx="6" fill="#ffffff"/></g>
+<path d="M 3440 892 Q 3440 886 3446 886 L 3894 886 Q 3900 886 3900 892 L 3900 934 L 3440 934 Z" fill="#0369A1"/>
+<rect x="3440" y="886" width="460" height="273" rx="6" fill="none" stroke="#0369A1" stroke-width="1.5"/>
+<line x1="3440" y1="934" x2="3900" y2="934" stroke="#0369A1" stroke-width="1.2"/>
+<text x="3670.0" y="901.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table comptes_epargne</text>
+<text x="3670.0" y="922.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >CompteEpargne</text>
+<text x="3454" y="952" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="3454" y="971" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="3454" y="990" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">epargnantId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="3454" y="1009" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">produitId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="3454" y="1028" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">accountNumber</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="3454" y="1047" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">balance</tspan><tspan fill="#0369a1">: Decimal(15,2)</tspan></text>
+<text x="3454" y="1066" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">status</tspan><tspan fill="#0369a1">: AccountStatus</tspan></text>
+<text x="3454" y="1085" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">openedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="3454.0" y="1104.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ closedAt: DateTime [0..1]</text>
+<text x="3454" y="1123" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="3454" y="1142" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">updatedAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="4220" y="324" width="460" height="349" rx="6" fill="#ffffff"/></g>
+<path d="M 4220 330 Q 4220 324 4226 324 L 4674 324 Q 4680 324 4680 330 L 4680 372 L 4220 372 Z" fill="#BE123C"/>
+<rect x="4220" y="324" width="460" height="349" rx="6" fill="none" stroke="#BE123C" stroke-width="1.5"/>
+<line x1="4220" y1="372" x2="4680" y2="372" stroke="#BE123C" stroke-width="1.2"/>
+<text x="4450.0" y="339.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table transactions</text>
+<text x="4450.0" y="360.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >Transaction</text>
+<text x="4234" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="4234" y="409" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="4234" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">compteEpargneId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="4234.0" y="447.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ agentId: UUID [0..1] {FK}</text>
+<text x="4234" y="466" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">reference</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="4234" y="485" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">idempotencyKey</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="4234" y="504" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">type</tspan><tspan fill="#0369a1">: TransactionType</tspan></text>
+<text x="4234" y="523" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">amount</tspan><tspan fill="#0369a1">: Decimal(15,2)</tspan></text>
+<text x="4234.0" y="542.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ balanceBefore: Decimal(15,2) [0..1]</text>
+<text x="4234.0" y="561.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ balanceAfter: Decimal(15,2) [0..1]</text>
+<text x="4234" y="580" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">status</tspan><tspan fill="#0369a1">: TransactionStatus</tspan></text>
+<text x="4234.0" y="599.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ description: string [0..1]</text>
+<text x="4234" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">operationDate</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<text x="4234.0" y="637.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ syncedAt: DateTime [0..1]</text>
+<text x="4234" y="656" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="5000" y="324" width="460" height="292" rx="6" fill="#ffffff"/></g>
+<path d="M 5000 330 Q 5000 324 5006 324 L 5454 324 Q 5460 324 5460 330 L 5460 372 L 5000 372 Z" fill="#4D7C0F"/>
+<rect x="5000" y="324" width="460" height="292" rx="6" fill="none" stroke="#4D7C0F" stroke-width="1.5"/>
+<line x1="5000" y1="372" x2="5460" y2="372" stroke="#4D7C0F" stroke-width="1.2"/>
+<text x="5230.0" y="339.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table notifications</text>
+<text x="5230.0" y="360.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >Notification</text>
+<text x="5014" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="5014" y="409" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">institutionId</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {FK}</tspan></text>
+<text x="5014.0" y="428.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ userId: UUID [0..1] {FK}</text>
+<text x="5014.0" y="447.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ epargnantId: UUID [0..1] {FK}</text>
+<text x="5014" y="466" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">type</tspan><tspan fill="#0369a1">: NotificationType</tspan></text>
+<text x="5014" y="485" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">channel</tspan><tspan fill="#0369a1">: NotificationChannel</tspan></text>
+<text x="5014" y="504" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">status</tspan><tspan fill="#0369a1">: NotificationStatus</tspan></text>
+<text x="5014" y="523" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">title</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="5014" y="542" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">message</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="5014.0" y="561.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ sentAt: DateTime [0..1]</text>
+<text x="5014.0" y="580.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ readAt: DateTime [0..1]</text>
+<text x="5014" y="599" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="5780" y="324" width="460" height="235" rx="6" fill="#ffffff"/></g>
+<path d="M 5780 330 Q 5780 324 5786 324 L 6234 324 Q 6240 324 6240 330 L 6240 372 L 5780 372 Z" fill="#475569"/>
+<rect x="5780" y="324" width="460" height="235" rx="6" fill="none" stroke="#475569" stroke-width="1.5"/>
+<line x1="5780" y1="372" x2="6240" y2="372" stroke="#475569" stroke-width="1.2"/>
+<text x="6010.0" y="339.5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«entity» · table journal_audit</text>
+<text x="6010.0" y="360.0" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#ffffff" font-weight="bold" text-anchor="middle" >JournalAudit</text>
+<text x="5794" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">id</tspan><tspan fill="#0369a1">: UUID</tspan><tspan fill="#b91c1c" font-size="10.5" font-weight="bold"> {PK}</tspan></text>
+<text x="5794.0" y="409.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ institutionId: UUID [0..1] {FK}</text>
+<text x="5794.0" y="428.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ userId: UUID [0..1] {FK}</text>
+<text x="5794" y="447" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">action</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="5794" y="466" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">entity</tspan><tspan fill="#0369a1">: string</tspan></text>
+<text x="5794.0" y="485.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ entityId: string [0..1]</text>
+<text x="5794.0" y="504.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ details: Json [0..1]</text>
+<text x="5794.0" y="523.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ ipAddress: string [0..1]</text>
+<text x="5794" y="542" font-family="Segoe UI, Arial, sans-serif" font-size="12.4"><tspan fill="#64748b">+ </tspan><tspan fill="#0f172a">createdAt</tspan><tspan fill="#0369a1">: DateTime</tspan></text>
+<g><rect x="3380" y="2077" width="620" height="221" rx="6" fill="#ffffff"/></g>
+<path d="M 3380 2083 Q 3380 2077 3386 2077 L 3994 2077 Q 4000 2077 4000 2083 L 4000 2123 L 3380 2123 Z" fill="#0369A1"/>
+<rect x="3380" y="2077" width="620" height="221" rx="6" fill="none" stroke="#0369A1" stroke-width="1.4"/>
+<line x1="3380" y1="2123" x2="4000" y2="2123" stroke="#0369A1" stroke-width="1.2"/>
+<text x="3690.0" y="2092.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="3690.0" y="2112.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >AccountService</text>
+<text x="3392.0" y="2140.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ normalizeAccountInput(body: unknown): AccountInput | null</text>
+<line x1="3390" y1="2148" x2="3990" y2="2148" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="3392.0" y="2159.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listAccounts(institutionId: string | undefined, search?: string, produitId?: string, status?:</text>
+<text x="3392.0" y="2174.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   string, page?: number, limit?: number): Promise&lt;{items, pagination}&gt;</text>
+<line x1="3390" y1="2182" x2="3990" y2="2182" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="3392.0" y="2193.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getAccountDetail(accountId: string, institutionId?: string): Promise&lt;{epargnant, institution,</text>
+<text x="3392.0" y="2208.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   produit, transactions} &amp; CompteEpargne&gt;</text>
+<line x1="3390" y1="2216" x2="3990" y2="2216" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="3392.0" y="2227.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ createAccount(institutionId: string, input: AccountInput, actorUserId?: string):</text>
+<text x="3392.0" y="2242.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;{epargnant, produit} &amp; CompteEpargne&gt;</text>
+<line x1="3390" y1="2250" x2="3990" y2="2250" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="3392.0" y="2261.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ setAccountStatus(accountId: string, institutionId: string, status: &quot;ACTIVE&quot; | &quot;INACTIVE&quot; |</text>
+<text x="3392.0" y="2276.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   &quot;BLOCKED&quot;, actorUserId?: string): Promise&lt;{epargnant, produit} &amp; CompteEpargne&gt;</text>
+<g><rect x="1820" y="1794" width="620" height="225" rx="6" fill="#ffffff"/></g>
+<path d="M 1820 1800 Q 1820 1794 1826 1794 L 2434 1794 Q 2440 1794 2440 1800 L 2440 1840 L 1820 1840 Z" fill="#B45309"/>
+<rect x="1820" y="1794" width="620" height="225" rx="6" fill="none" stroke="#B45309" stroke-width="1.4"/>
+<line x1="1820" y1="1840" x2="2440" y2="1840" stroke="#B45309" stroke-width="1.2"/>
+<text x="2130.0" y="1809.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="2130.0" y="1829.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >AgencyService</text>
+<text x="1832.0" y="1857.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ normalizeAgencyInput(body: unknown): AgencyInput | null</text>
+<line x1="1830" y1="1865" x2="2430" y2="1865" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="1876.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listInstitutionAgencies(institutionId: string, search?: string, status?: string, page?: number,</text>
+<text x="1832.0" y="1891.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   limit?: number): Promise&lt;{items, pagination}&gt;</text>
+<line x1="1830" y1="1899" x2="2430" y2="1899" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="1910.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getAgencyDetail(agencyId: string, institutionId?: string): Promise&lt;{agents, institution} &amp; Agence&gt;</text>
+<line x1="1830" y1="1918" x2="2430" y2="1918" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="1929.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ createAgency(institutionId: string, input: AgencyInput, actorUserId?: string): Promise&lt;Agence&gt;</text>
+<line x1="1830" y1="1937" x2="2430" y2="1937" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="1948.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ updateAgency(agencyId: string, institutionId: string, input: AgencyInput, actorUserId?: string):</text>
+<text x="1832.0" y="1963.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;Agence&gt;</text>
+<line x1="1830" y1="1971" x2="2430" y2="1971" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="1982.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ setAgencyStatus(agencyId: string, institutionId: string, isActive: boolean, actorUserId?: string):</text>
+<text x="1832.0" y="1997.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;Agence&gt;</text>
+<g><rect x="4160" y="2171" width="620" height="119" rx="6" fill="#ffffff"/></g>
+<path d="M 4160 2177 Q 4160 2171 4166 2171 L 4774 2171 Q 4780 2171 4780 2177 L 4780 2217 L 4160 2217 Z" fill="#BE123C"/>
+<rect x="4160" y="2171" width="620" height="119" rx="6" fill="none" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="4160" y1="2217" x2="4780" y2="2217" stroke="#BE123C" stroke-width="1.2"/>
+<text x="4470.0" y="2186.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="4470.0" y="2206.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >AgentOperationsService</text>
+<text x="4172.0" y="2234.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ summarizeAgentOperations(grouped: Array&lt;{type, status, _count, _sum}&gt;): AgentOperationsSummary</text>
+<line x1="4170" y1="2242" x2="4770" y2="2242" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2253.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listAgentOperations(institutionId: string, agentUserId: string, query?: AgentOperationsQuery,</text>
+<text x="4172.0" y="2268.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   database?: AgentOperationsDb): Promise&lt;{items, summary, pagination}&gt;</text>
+<g><rect x="1820" y="2330" width="620" height="100" rx="6" fill="#ffffff"/></g>
+<path d="M 1820 2336 Q 1820 2330 1826 2330 L 2434 2330 Q 2440 2330 2440 2336 L 2440 2376 L 1820 2376 Z" fill="#B45309"/>
+<rect x="1820" y="2330" width="620" height="100" rx="6" fill="none" stroke="#B45309" stroke-width="1.4"/>
+<line x1="1820" y1="2376" x2="2440" y2="2376" stroke="#B45309" stroke-width="1.2"/>
+<text x="2130.0" y="2345.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="2130.0" y="2365.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >AgentPerformanceService</text>
+<text x="1832.0" y="2393.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getInstitutionAgentPerformance(institutionId: string, query?: AgentPerformanceQuery, database?:</text>
+<text x="1832.0" y="2408.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   AgentPerformanceDb, now?: Date): Promise&lt;{timezone, period, items, summary, pagination}&gt;</text>
+<g><rect x="1820" y="2047" width="620" height="255" rx="6" fill="#ffffff"/></g>
+<path d="M 1820 2053 Q 1820 2047 1826 2047 L 2434 2047 Q 2440 2047 2440 2053 L 2440 2093 L 1820 2093 Z" fill="#B45309"/>
+<rect x="1820" y="2047" width="620" height="255" rx="6" fill="none" stroke="#B45309" stroke-width="1.4"/>
+<line x1="1820" y1="2093" x2="2440" y2="2093" stroke="#B45309" stroke-width="1.2"/>
+<text x="2130.0" y="2062.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="2130.0" y="2082.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >AgentService</text>
+<text x="1832.0" y="2110.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ normalizeAgentInput(body: unknown): AgentInput | null</text>
+<line x1="1830" y1="2118" x2="2430" y2="2118" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="2129.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listInstitutionAgents(institutionId: string, search?: string, agenceId?: string, status?: string,</text>
+<text x="1832.0" y="2144.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   page?: number, limit?: number): Promise&lt;{items, pagination}&gt;</text>
+<line x1="1830" y1="2152" x2="2430" y2="2152" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="2163.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getAgentDetail(agentId: string, institutionId?: string): Promise&lt;{agence, institution,</text>
+<text x="1832.0" y="2178.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   transactions, user} &amp; Agent&gt;</text>
+<line x1="1830" y1="2186" x2="2430" y2="2186" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="2197.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ createAgent(institutionId: string, input: AgentInput, actorUserId?: string): Promise&lt;{agent,</text>
+<text x="1832.0" y="2212.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   temporaryPassword}&gt;</text>
+<line x1="1830" y1="2220" x2="2430" y2="2220" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="2231.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ updateAgent(agentId: string, institutionId: string, input: AgentInput, actorUserId?: string):</text>
+<text x="1832.0" y="2246.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;{agence, user} &amp; Agent&gt;</text>
+<line x1="1830" y1="2254" x2="2430" y2="2254" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1832.0" y="2265.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ setAgentStatus(agentId: string, institutionId: string, isActive: boolean, actorUserId?: string):</text>
+<text x="1832.0" y="2280.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;{agence, user} &amp; Agent&gt;</text>
+<g><rect x="260" y="1794" width="620" height="233" rx="6" fill="#ffffff"/></g>
+<path d="M 260 1800 Q 260 1794 266 1794 L 874 1794 Q 880 1794 880 1800 L 880 1840 L 260 1840 Z" fill="#2563EB"/>
+<rect x="260" y="1794" width="620" height="233" rx="6" fill="none" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="260" y1="1840" x2="880" y2="1840" stroke="#2563EB" stroke-width="1.2"/>
+<text x="570.0" y="1809.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="570.0" y="1829.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >AuthService</text>
+<text x="272.0" y="1857.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ normalizeEmail(value: string): string</text>
+<line x1="270" y1="1865" x2="870" y2="1865" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="272.0" y="1876.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ hashIdentifier(value: string): string</text>
+<line x1="270" y1="1884" x2="870" y2="1884" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="272.0" y="1895.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ hashSessionToken(token: string): string</text>
+<line x1="270" y1="1903" x2="870" y2="1903" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="272.0" y="1914.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getClientIp(request: Request): string | undefined</text>
+<line x1="270" y1="1922" x2="870" y2="1922" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="272.0" y="1933.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ authenticateCredentials(request: Request, identifier: string, password: string): Promise&lt;{token,</text>
+<text x="272.0" y="1948.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   session, user, mustChangePassword, redirectTo}&gt;</text>
+<line x1="270" y1="1956" x2="870" y2="1956" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="272.0" y="1967.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ revokeSessionByToken(token: string): Promise&lt;void&gt;</text>
+<line x1="270" y1="1975" x2="870" y2="1975" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="272.0" y="1986.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ parseSessionCookie(cookieHeader: string | undefined): string | undefined</text>
+<line x1="270" y1="1994" x2="870" y2="1994" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="272.0" y="2005.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ resolveSession(token: string): Promise&lt;{session, user, institutionId, roleCodes} | null&gt;</text>
+<g><rect x="4160" y="2318" width="620" height="172" rx="6" fill="#ffffff"/></g>
+<path d="M 4160 2324 Q 4160 2318 4166 2318 L 4774 2318 Q 4780 2318 4780 2324 L 4780 2364 L 4160 2364 Z" fill="#BE123C"/>
+<rect x="4160" y="2318" width="620" height="172" rx="6" fill="none" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="4160" y1="2364" x2="4780" y2="2364" stroke="#BE123C" stroke-width="1.2"/>
+<text x="4470.0" y="2333.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="4470.0" y="2353.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >DailyCloseService</text>
+<text x="4172.0" y="2381.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ todayInClosingTimeZone(now?: Date): string</text>
+<line x1="4170" y1="2389" x2="4770" y2="2389" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2400.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getDailyClosePeriod(date: string, timeZone?: string): DailyClosePeriod</text>
+<line x1="4170" y1="2408" x2="4770" y2="2408" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2419.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ summarizeDailyCloseOperations(operations: Array&lt;Pick&lt;DailyCloseOperation, &quot;type&quot; | &quot;status&quot; |</text>
+<text x="4172.0" y="2434.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   &quot;amount&quot;&gt;&gt;): DailyCloseSummary</text>
+<line x1="4170" y1="2442" x2="4770" y2="2442" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2453.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getAgentDailyClose(institutionId: string, agentUserId: string, date: string, db?: DailyCloseDb,</text>
+<text x="4172.0" y="2468.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   now?: Date): Promise&lt;{deposits, withdrawals, totals, date, timezone, …}&gt;</text>
+<g><rect x="4160" y="1794" width="620" height="202" rx="6" fill="#ffffff"/></g>
+<path d="M 4160 1800 Q 4160 1794 4166 1794 L 4774 1794 Q 4780 1794 4780 1800 L 4780 1840 L 4160 1840 Z" fill="#BE123C"/>
+<rect x="4160" y="1794" width="620" height="202" rx="6" fill="none" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="4160" y1="1840" x2="4780" y2="1840" stroke="#BE123C" stroke-width="1.2"/>
+<text x="4470.0" y="1809.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="4470.0" y="1829.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >DepositService</text>
+<text x="4172.0" y="1857.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ normalizeDepositInput(body: unknown): DepositInput | null</text>
+<line x1="4170" y1="1865" x2="4770" y2="1865" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="1876.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ createDeposit(institutionId: string, agentUserId: string, input: DepositInput):</text>
+<text x="4172.0" y="1891.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;{transaction, institution, agent, idempotent}&gt;</text>
+<line x1="4170" y1="1899" x2="4770" y2="1899" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="1910.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listAgentDeposits(institutionId: string, agentUserId: string, search?: string, status?: string,</text>
+<text x="4172.0" y="1925.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   dateFrom?: string, dateTo?: string, page?: number, limit?: number): Promise&lt;{items, summary,</text>
+<text x="4172.0" y="1940.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   pagination}&gt;</text>
+<line x1="4170" y1="1948" x2="4770" y2="1948" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="1959.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getAgentDepositDetail(institutionId: string, agentUserId: string, transactionId: string):</text>
+<text x="4172.0" y="1974.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;{agent, compteEpargne, institution} &amp; Transaction&gt;</text>
+<g><rect x="5720" y="2058" width="620" height="134" rx="6" fill="#ffffff"/></g>
+<path d="M 5720 2064 Q 5720 2058 5726 2058 L 6334 2058 Q 6340 2058 6340 2064 L 6340 2104 L 5720 2104 Z" fill="#475569"/>
+<rect x="5720" y="2058" width="620" height="134" rx="6" fill="none" stroke="#475569" stroke-width="1.4"/>
+<line x1="5720" y1="2104" x2="6340" y2="2104" stroke="#475569" stroke-width="1.2"/>
+<text x="6030.0" y="2073.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="6030.0" y="2093.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >InstitutionAuditService</text>
+<text x="5732.0" y="2121.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ serializeInstitutionAudit(record: InstitutionAuditRecord): {id, action, entity, entityId, details,</text>
+<text x="5732.0" y="2136.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   …}</text>
+<line x1="5730" y1="2144" x2="6330" y2="2144" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="5732.0" y="2155.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listInstitutionAuditLogs(institutionId: string, query?: InstitutionAuditQuery, database?:</text>
+<text x="5732.0" y="2170.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   InstitutionAuditDb): Promise&lt;{items, actions, pagination}&gt;</text>
+<g><rect x="1040" y="2247" width="620" height="183" rx="6" fill="#ffffff"/></g>
+<path d="M 1040 2253 Q 1040 2247 1046 2247 L 1654 2247 Q 1660 2247 1660 2253 L 1660 2293 L 1040 2293 Z" fill="#0F766E"/>
+<rect x="1040" y="2247" width="620" height="183" rx="6" fill="none" stroke="#0F766E" stroke-width="1.4"/>
+<line x1="1040" y1="2293" x2="1660" y2="2293" stroke="#0F766E" stroke-width="1.2"/>
+<text x="1350.0" y="2262.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="1350.0" y="2282.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >InstitutionBrandingService</text>
+<text x="1052.0" y="2310.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getInstitutionBranding(institutionId: string, database?: BrandingDb): Promise&lt;{name, displayName,</text>
+<text x="1052.0" y="2325.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   commercialName, logoUrl, primaryColor, …}&gt;</text>
+<line x1="1050" y1="2333" x2="1650" y2="2333" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="2344.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ updateInstitutionBranding(institutionId: string, input: BrandingUpdate, actorUserId: string |</text>
+<text x="1052.0" y="2359.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   undefined, database?: BrandingDb): Promise&lt;{name, displayName, commercialName, logoUrl,</text>
+<text x="1052.0" y="2374.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   primaryColor, …}&gt;</text>
+<line x1="1050" y1="2382" x2="1650" y2="2382" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="2393.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ resetInstitutionBranding(institutionId: string, actorUserId: string | undefined, database?:</text>
+<text x="1052.0" y="2408.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   BrandingDb): Promise&lt;{name, displayName, commercialName, logoUrl, primaryColor, …}&gt;</text>
+<g><rect x="4160" y="2993" width="620" height="100" rx="6" fill="#ffffff"/></g>
+<path d="M 4160 2999 Q 4160 2993 4166 2993 L 4774 2993 Q 4780 2993 4780 2999 L 4780 3039 L 4160 3039 Z" fill="#BE123C"/>
+<rect x="4160" y="2993" width="620" height="100" rx="6" fill="none" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="4160" y1="3039" x2="4780" y2="3039" stroke="#BE123C" stroke-width="1.2"/>
+<text x="4470.0" y="3008.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="4470.0" y="3028.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >InstitutionReconciliationService</text>
+<text x="4172.0" y="3056.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getInstitutionReconciliation(institutionId: string, query?: ReconciliationQuery, database?:</text>
+<text x="4172.0" y="3071.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   ReconciliationDb): Promise&lt;{items, summary, pagination}&gt;</text>
+<g><rect x="1040" y="1998" width="620" height="221" rx="6" fill="#ffffff"/></g>
+<path d="M 1040 2004 Q 1040 1998 1046 1998 L 1654 1998 Q 1660 1998 1660 2004 L 1660 2044 L 1040 2044 Z" fill="#0F766E"/>
+<rect x="1040" y="1998" width="620" height="221" rx="6" fill="none" stroke="#0F766E" stroke-width="1.4"/>
+<line x1="1040" y1="2044" x2="1660" y2="2044" stroke="#0F766E" stroke-width="1.2"/>
+<text x="1350.0" y="2013.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="1350.0" y="2033.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >InstitutionService</text>
+<text x="1052.0" y="2061.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ validateSuspensionReason(reason: unknown): string | null</text>
+<line x1="1050" y1="2069" x2="1650" y2="2069" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="2080.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listInstitutions(search?: string, status?: string, page?: number, limit?: number): Promise&lt;{items,</text>
+<text x="1052.0" y="2095.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   pagination}&gt;</text>
+<line x1="1050" y1="2103" x2="1650" y2="2103" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="2114.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getInstitutionDetail(id: string): Promise&lt;{address, auditLogs, city, commercialName, createdAt,</text>
+<text x="1052.0" y="2129.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   …}&gt;</text>
+<line x1="1050" y1="2137" x2="1650" y2="2137" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="2148.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ activateInstitution(id: string, actorUserId?: string): Promise&lt;{id, name, slug, status,</text>
+<text x="1052.0" y="2163.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   updatedAt}&gt;</text>
+<line x1="1050" y1="2171" x2="1650" y2="2171" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="2182.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ suspendInstitution(id: string, reason: string, actorUserId?: string): Promise&lt;{id, name, slug,</text>
+<text x="1052.0" y="2197.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   status, updatedAt}&gt;</text>
+<g><rect x="4160" y="2646" width="620" height="319" rx="6" fill="#ffffff"/></g>
+<path d="M 4160 2652 Q 4160 2646 4166 2646 L 4774 2646 Q 4780 2646 4780 2652 L 4780 2692 L 4160 2692 Z" fill="#BE123C"/>
+<rect x="4160" y="2646" width="620" height="319" rx="6" fill="none" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="4160" y1="2692" x2="4780" y2="2692" stroke="#BE123C" stroke-width="1.2"/>
+<text x="4470.0" y="2661.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="4470.0" y="2681.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >InstitutionSupervisionService</text>
+<text x="4172.0" y="2709.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ serializeInstitutionOperation(item: InstitutionOperationItem): {id, reference, type, amount,</text>
+<text x="4172.0" y="2724.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   balanceBefore, …}</text>
+<line x1="4170" y1="2732" x2="4770" y2="2732" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2743.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ serializeInstitutionOperationDetail(item: InstitutionOperationDetailRecord): {id, reference, type,</text>
+<text x="4172.0" y="2758.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   amount, balanceBefore, …}</text>
+<line x1="4170" y1="2766" x2="4770" y2="2766" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2777.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listSupervisionAgentOptions(institutionId: string, query?: SupervisionOptionsQuery, database?:</text>
+<text x="4172.0" y="2792.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   InstitutionSupervisionDb): Promise&lt;{items, pagination}&gt;</text>
+<line x1="4170" y1="2800" x2="4770" y2="2800" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2811.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listSupervisionAgencyOptions(institutionId: string, query?: SupervisionOptionsQuery, database?:</text>
+<text x="4172.0" y="2826.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   InstitutionSupervisionDb): Promise&lt;{items, pagination}&gt;</text>
+<line x1="4170" y1="2834" x2="4770" y2="2834" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2845.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listInstitutionOperations(institutionId: string, query?: InstitutionOperationsQuery, database?:</text>
+<text x="4172.0" y="2860.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   InstitutionSupervisionDb): Promise&lt;{items, summary, pagination}&gt;</text>
+<line x1="4170" y1="2868" x2="4770" y2="2868" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2879.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getInstitutionOperationDetail(institutionId: string, transactionId: string, database?:</text>
+<text x="4172.0" y="2894.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   InstitutionSupervisionDb): Promise&lt;{id, reference, type, amount, balanceBefore, …}&gt;</text>
+<line x1="4170" y1="2902" x2="4770" y2="2902" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2913.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getInstitutionDashboard(institutionId: string, query?: InstitutionDashboardQuery, database?:</text>
+<text x="4172.0" y="2928.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   InstitutionSupervisionDb, now?: Date): Promise&lt;{timezone, generatedAt, institution, date, counts,</text>
+<text x="4172.0" y="2943.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   …}&gt;</text>
+<g><rect x="3380" y="1794" width="620" height="255" rx="6" fill="#ffffff"/></g>
+<path d="M 3380 1800 Q 3380 1794 3386 1794 L 3994 1794 Q 4000 1794 4000 1800 L 4000 1840 L 3380 1840 Z" fill="#0369A1"/>
+<rect x="3380" y="1794" width="620" height="255" rx="6" fill="none" stroke="#0369A1" stroke-width="1.4"/>
+<line x1="3380" y1="1840" x2="4000" y2="1840" stroke="#0369A1" stroke-width="1.2"/>
+<text x="3690.0" y="1809.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="3690.0" y="1829.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >ProductService</text>
+<text x="3392.0" y="1857.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ normalizeProductInput(body: unknown): ProductInput | null</text>
+<line x1="3390" y1="1865" x2="3990" y2="1865" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="3392.0" y="1876.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listProducts(institutionId: string | undefined, search?: string, category?: string, status?:</text>
+<text x="3392.0" y="1891.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   string, page?: number, limit?: number): Promise&lt;{items, pagination}&gt;</text>
+<line x1="3390" y1="1899" x2="3990" y2="1899" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="3392.0" y="1910.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getProductDetail(productId: string, institutionId?: string): Promise&lt;{_count, collectionDays,</text>
+<text x="3392.0" y="1925.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   institution, savingsAccounts} &amp; ProduitEpargne&gt;</text>
+<line x1="3390" y1="1933" x2="3990" y2="1933" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="3392.0" y="1944.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ createProduct(institutionId: string, input: ProductInput, actorUserId?: string):</text>
+<text x="3392.0" y="1959.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;ProduitEpargne&gt;</text>
+<line x1="3390" y1="1967" x2="3990" y2="1967" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="3392.0" y="1978.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ updateProduct(productId: string, institutionId: string, input: ProductInput, actorUserId?:</text>
+<text x="3392.0" y="1993.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   string): Promise&lt;ProduitEpargne&gt;</text>
+<line x1="3390" y1="2001" x2="3990" y2="2001" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="3392.0" y="2012.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ setProductStatus(productId: string, institutionId: string, status: &quot;ACTIVE&quot; | &quot;INACTIVE&quot; |</text>
+<text x="3392.0" y="2027.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   &quot;ARCHIVED&quot;, actorUserId?: string): Promise&lt;ProduitEpargne&gt;</text>
+<g><rect x="1040" y="1794" width="620" height="176" rx="6" fill="#ffffff"/></g>
+<path d="M 1040 1800 Q 1040 1794 1046 1794 L 1654 1794 Q 1660 1794 1660 1800 L 1660 1840 L 1040 1840 Z" fill="#0F766E"/>
+<rect x="1040" y="1794" width="620" height="176" rx="6" fill="none" stroke="#0F766E" stroke-width="1.4"/>
+<line x1="1040" y1="1840" x2="1660" y2="1840" stroke="#0F766E" stroke-width="1.2"/>
+<text x="1350.0" y="1809.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="1350.0" y="1829.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >RegistrationService</text>
+<text x="1052.0" y="1857.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ createRegistration(data: CreateRegistrationInput): Promise&lt;DemandeInscription&gt;</text>
+<line x1="1050" y1="1865" x2="1650" y2="1865" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="1876.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listRegistrations(status?: string, page?: number, limit?: number): Promise&lt;{items, pagination}&gt;</text>
+<line x1="1050" y1="1884" x2="1650" y2="1884" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="1895.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getRegistration(id: string): Promise&lt;{institution} &amp; DemandeInscription&gt;</text>
+<line x1="1050" y1="1903" x2="1650" y2="1903" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="1914.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ approveRegistration(id: string, decidedByUserId?: string): Promise&lt;{registration, institution}&gt;</text>
+<line x1="1050" y1="1922" x2="1650" y2="1922" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="1052.0" y="1933.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ rejectRegistration(id: string, reason: string, decidedByUserId?: string):</text>
+<text x="1052.0" y="1948.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;DemandeInscription&gt;</text>
+<g><rect x="2600" y="2081" width="620" height="255" rx="6" fill="#ffffff"/></g>
+<path d="M 2600 2087 Q 2600 2081 2606 2081 L 3214 2081 Q 3220 2081 3220 2087 L 3220 2127 L 2600 2127 Z" fill="#7C3AED"/>
+<rect x="2600" y="2081" width="620" height="255" rx="6" fill="none" stroke="#7C3AED" stroke-width="1.4"/>
+<line x1="2600" y1="2127" x2="3220" y2="2127" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="2910.0" y="2096.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="2910.0" y="2116.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >SaverAccessService</text>
+<text x="2612.0" y="2144.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ generateTemporaryPassword(random?: (max: number) =&gt; number): string</text>
+<line x1="2610" y1="2152" x2="3210" y2="2152" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2163.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ validateNewPassword(value: unknown): string | null</text>
+<line x1="2610" y1="2171" x2="3210" y2="2171" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2182.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ hashPassword(password: string): Promise&lt;string&gt;</text>
+<line x1="2610" y1="2190" x2="3210" y2="2190" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2201.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getSaverAccessState(institutionId: string, saverId: string, database?: SaverAccessDb):</text>
+<text x="2612.0" y="2216.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;SaverAccessState&gt;</text>
+<line x1="2610" y1="2224" x2="3210" y2="2224" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2235.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ setSaverAccessStatus(institutionId: string, saverId: string, action: SaverAccessAction,</text>
+<text x="2612.0" y="2250.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   actorUserId: string | undefined, database?: SaverAccessDb, now?: () =&gt; Date): Promise&lt;{saverId,</text>
+<text x="2612.0" y="2265.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   status, revokedSessions}&gt;</text>
+<line x1="2610" y1="2273" x2="3210" y2="2273" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2284.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ resetSaverPassword(institutionId: string, saverId: string, actorUserId: string | undefined,</text>
+<text x="2612.0" y="2299.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   database?: SaverAccessDb, options?: {generatePassword, hashPassword, now}):</text>
+<text x="2612.0" y="2314.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;ResetSaverPasswordResult&gt;</text>
+<g><rect x="2600" y="2364" width="620" height="338" rx="6" fill="#ffffff"/></g>
+<path d="M 2600 2370 Q 2600 2364 2606 2364 L 3214 2364 Q 3220 2364 3220 2370 L 3220 2410 L 2600 2410 Z" fill="#7C3AED"/>
+<rect x="2600" y="2364" width="620" height="338" rx="6" fill="none" stroke="#7C3AED" stroke-width="1.4"/>
+<line x1="2600" y1="2410" x2="3220" y2="2410" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="2910.0" y="2379.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="2910.0" y="2399.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >SaverEspaceService</text>
+<text x="2612.0" y="2427.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ serializeSaverOperation(item: SaverOperationItem): {id, reference, type, amount, balanceBefore, …}</text>
+<line x1="2610" y1="2435" x2="3210" y2="2435" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2446.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ serializeSaverOperationDetail(item: SaverOperationDetail): {id, reference, type, amount,</text>
+<text x="2612.0" y="2461.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   balanceBefore, …}</text>
+<line x1="2610" y1="2469" x2="3210" y2="2469" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2480.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getSaverDashboard(institutionId: string, saverId: string, database?: SaverEspaceDb):</text>
+<text x="2612.0" y="2495.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;{totalBalance, accountsCount, activeAccounts, products, accounts, …}&gt;</text>
+<line x1="2610" y1="2503" x2="3210" y2="2503" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2514.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listSaverAccounts(institutionId: string, saverId: string, query?: {page, limit}, database?:</text>
+<text x="2612.0" y="2529.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   SaverEspaceDb): Promise&lt;{items, pagination}&gt;</text>
+<line x1="2610" y1="2537" x2="3210" y2="2537" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2548.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listSaverOperations(institutionId: string, saverId: string, query?: SaverOperationsQuery,</text>
+<text x="2612.0" y="2563.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   database?: SaverEspaceDb): Promise&lt;{items, summary, pagination}&gt;</text>
+<line x1="2610" y1="2571" x2="3210" y2="2571" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2582.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getSaverOperationDetail(institutionId: string, saverId: string, operationId: string, database?:</text>
+<text x="2612.0" y="2597.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   SaverEspaceDb): Promise&lt;{id, reference, type, amount, balanceBefore, …}&gt;</text>
+<line x1="2610" y1="2605" x2="3210" y2="2605" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2616.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getSaverProfile(institutionId: string, saverId: string, database?: SaverEspaceDb): Promise&lt;{id,</text>
+<text x="2612.0" y="2631.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   clientCode, firstName, lastName, phone, …}&gt;</text>
+<line x1="2610" y1="2639" x2="3210" y2="2639" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2650.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ updateSaverProfile(institutionId: string, saverId: string, input: SaverProfileUpdate, actorUserId:</text>
+<text x="2612.0" y="2665.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   string | undefined, database?: SaverEspaceDb): Promise&lt;{id, clientCode, firstName, lastName,</text>
+<text x="2612.0" y="2680.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   phone, …}&gt;</text>
+<g><rect x="2600" y="2730" width="620" height="115" rx="6" fill="#ffffff"/></g>
+<path d="M 2600 2736 Q 2600 2730 2606 2730 L 3214 2730 Q 3220 2730 3220 2736 L 3220 2776 L 2600 2776 Z" fill="#7C3AED"/>
+<rect x="2600" y="2730" width="620" height="115" rx="6" fill="none" stroke="#7C3AED" stroke-width="1.4"/>
+<line x1="2600" y1="2776" x2="3220" y2="2776" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="2910.0" y="2745.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="2910.0" y="2765.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >SaverPasswordService</text>
+<text x="2612.0" y="2793.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ changeSaverPassword(institutionId: string, saverId: string, currentSessionId: string, actorUserId:</text>
+<text x="2612.0" y="2808.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   string | undefined, input: SaverPasswordChangeInput, database?: SaverPasswordDb, options?:</text>
+<text x="2612.0" y="2823.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   {hashPassword, now}): Promise&lt;{changed, revokedSessions}&gt;</text>
+<g><rect x="2600" y="1794" width="620" height="259" rx="6" fill="#ffffff"/></g>
+<path d="M 2600 1800 Q 2600 1794 2606 1794 L 3214 1794 Q 3220 1794 3220 1800 L 3220 1840 L 2600 1840 Z" fill="#7C3AED"/>
+<rect x="2600" y="1794" width="620" height="259" rx="6" fill="none" stroke="#7C3AED" stroke-width="1.4"/>
+<line x1="2600" y1="1840" x2="3220" y2="1840" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="2910.0" y="1809.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="2910.0" y="1829.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >SaverService</text>
+<text x="2612.0" y="1857.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ normalizeSaverInput(body: unknown): SaverInput | null</text>
+<line x1="2610" y1="1865" x2="3210" y2="1865" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="1876.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ nextClientCodeFromLast(lastClientCode: string | null | undefined): string</text>
+<line x1="2610" y1="1884" x2="3210" y2="1884" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="1895.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ listSavers(institutionId: string | undefined, search?: string, status?: string, page?: number,</text>
+<text x="2612.0" y="1910.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   limit?: number): Promise&lt;{items, pagination}&gt;</text>
+<line x1="2610" y1="1918" x2="3210" y2="1918" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="1929.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ getSaverDetail(saverId: string, institutionId?: string): Promise&lt;{institution, notifications,</text>
+<text x="2612.0" y="1944.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   savingsAccounts, user} &amp; {id, institutionId, userId, clientCode, firstName, …}&gt;</text>
+<line x1="2610" y1="1952" x2="3210" y2="1952" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="1963.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ createSaver(institutionId: string, input: SaverInput, actorUserId?: string): Promise&lt;CreatedSaver&gt;</text>
+<line x1="2610" y1="1971" x2="3210" y2="1971" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="1982.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ updateSaver(saverId: string, institutionId: string, input: SaverInput, actorUserId?: string):</text>
+<text x="2612.0" y="1997.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;Epargnant&gt;</text>
+<line x1="2610" y1="2005" x2="3210" y2="2005" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="2612.0" y="2016.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ setSaverStatus(saverId: string, institutionId: string, status: &quot;ACTIVE&quot; | &quot;INACTIVE&quot; | &quot;BLOCKED&quot;,</text>
+<text x="2612.0" y="2031.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   actorUserId?: string): Promise&lt;Epargnant&gt;</text>
+<g><rect x="4160" y="2518" width="620" height="100" rx="6" fill="#ffffff"/></g>
+<path d="M 4160 2524 Q 4160 2518 4166 2518 L 4774 2518 Q 4780 2518 4780 2524 L 4780 2564 L 4160 2564 Z" fill="#BE123C"/>
+<rect x="4160" y="2518" width="620" height="100" rx="6" fill="none" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="4160" y1="2564" x2="4780" y2="2564" stroke="#BE123C" stroke-width="1.2"/>
+<text x="4470.0" y="2533.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="4470.0" y="2553.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >TransactionIdempotency</text>
+<text x="4172.0" y="2581.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ assertIdempotentTransactionMatches(existing: ExistingIdempotentTransaction, expected:</text>
+<text x="4172.0" y="2596.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   ExpectedIdempotentTransaction): void</text>
+<g><rect x="4160" y="2024" width="620" height="119" rx="6" fill="#ffffff"/></g>
+<path d="M 4160 2030 Q 4160 2024 4166 2024 L 4774 2024 Q 4780 2024 4780 2030 L 4780 2070 L 4160 2070 Z" fill="#BE123C"/>
+<rect x="4160" y="2024" width="620" height="119" rx="6" fill="none" stroke="#BE123C" stroke-width="1.4"/>
+<line x1="4160" y1="2070" x2="4780" y2="2070" stroke="#BE123C" stroke-width="1.2"/>
+<text x="4470.0" y="2039.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«service»</text>
+<text x="4470.0" y="2059.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >WithdrawalService</text>
+<text x="4172.0" y="2087.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ normalizeWithdrawalInput(body: unknown): WithdrawalInput | null</text>
+<line x1="4170" y1="2095" x2="4770" y2="2095" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="4172.0" y="2106.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#0f172a" font-weight="normal" text-anchor="start" >+ createWithdrawal(institutionId: string, agentUserId: string, input: WithdrawalInput):</text>
+<text x="4172.0" y="2121.0" font-family="Consolas, 'Courier New', monospace" font-size="10.6" fill="#334155" font-weight="normal" text-anchor="start" >   Promise&lt;{transaction, institution, agent, idempotent}&gt;</text>
+<g><rect x="5720" y="1926" width="620" height="104" rx="6" fill="#ffffff"/></g>
+<path d="M 5720 1932 Q 5720 1926 5726 1926 L 6334 1926 Q 6340 1926 6340 1932 L 6340 1972 L 5720 1972 Z" fill="#475569"/>
+<rect x="5720" y="1926" width="620" height="104" rx="6" fill="none" stroke="#475569" stroke-width="1.4"/>
+<line x1="5720" y1="1971" x2="6340" y2="1971" stroke="#475569" stroke-width="1.2"/>
+<text x="6030.0" y="1941.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«exception» · errorHandler.ts</text>
+<text x="6030.0" y="1961.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >ApiError</text>
+<text x="5734.0" y="1992.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ statusCode: number</text>
+<line x1="5730" y1="1997" x2="6330" y2="1997" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="5734.0" y="2015.0" font-family="Consolas, 'Courier New', monospace" font-size="11.2" fill="#0f172a" font-weight="normal" text-anchor="start" >+ ApiError(statusCode: number, message: string)</text>
+<g><rect x="5720" y="1794" width="620" height="104" rx="6" fill="#ffffff"/></g>
+<path d="M 5720 1800 Q 5720 1794 5726 1794 L 6334 1794 Q 6340 1794 6340 1800 L 6340 1840 L 5720 1840 Z" fill="#475569"/>
+<rect x="5720" y="1794" width="620" height="104" rx="6" fill="none" stroke="#475569" stroke-width="1.4"/>
+<line x1="5720" y1="1839" x2="6340" y2="1839" stroke="#475569" stroke-width="1.2"/>
+<text x="6030.0" y="1809.0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffffff" font-weight="normal" text-anchor="middle" >«exception» · JavaScript natif</text>
+<text x="6030.0" y="1829.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle" >Error</text>
+<text x="5734.0" y="1860.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ name: string</text>
+<text x="5734.0" y="1877.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.4" fill="#0f172a" font-weight="normal" text-anchor="start" >+ message: string</text>
+<path d="M 4940 1794 L 5542 1794 L 5560 1812 L 5560 1926 L 4940 1926 Z" fill="#FFFBEB" stroke="#CA8A04" stroke-width="1.2"/>
+<path d="M 5542 1794 L 5542 1812 L 5560 1812" fill="none" stroke="#CA8A04" stroke-width="1.1"/>
+<text x="4954.0" y="1816.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#854D0E" font-weight="bold" text-anchor="start" >Note — notifications</text>
+<text x="4954.0" y="1836.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.6" fill="#422006" font-weight="normal" text-anchor="start" >Aucun service applicatif ne crée ni n&#x27;envoie de notification.</text>
+<text x="4954.0" y="1854.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.6" fill="#422006" font-weight="normal" text-anchor="start" >La table notifications n&#x27;est que lue par SaverService</text>
+<text x="4954.0" y="1872.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.6" fill="#422006" font-weight="normal" text-anchor="start" >(listNotifications) ; aucune écriture dans backend/src/services.</text>
+<text x="4954.0" y="1890.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.6" fill="#422006" font-weight="normal" text-anchor="start" >Table vide en base locale (0 ligne) — voir specification_physique.md.</text>
+<path d="M 4940 1966 L 5542 1966 L 5560 1984 L 5560 2098 L 4940 2098 Z" fill="#FFFBEB" stroke="#CA8A04" stroke-width="1.2"/>
+<path d="M 5542 1966 L 5542 1984 L 5560 1984" fill="none" stroke="#CA8A04" stroke-width="1.1"/>
+<text x="4954.0" y="1988.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#854D0E" font-weight="bold" text-anchor="start" >Note — dépendances vers ApiError</text>
+<text x="4954.0" y="2008.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.6" fill="#422006" font-weight="normal" text-anchor="start" >Les 21 classes «service» importent ApiError</text>
+<text x="4954.0" y="2026.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.6" fill="#422006" font-weight="normal" text-anchor="start" >(backend/src/middlewares/errorHandler.ts) : dépendance «use»</text>
+<text x="4954.0" y="2044.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.6" fill="#422006" font-weight="normal" text-anchor="start" >de chaque service vers ApiError (21 dépendances explicites dans le XMI).</text>
+<text x="4954.0" y="2062.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.6" fill="#422006" font-weight="normal" text-anchor="start" >Représentation factorisée ici pour la lisibilité du diagramme.</text>
+<path d="M 5560 1972.0 L 5708.0 1972.0" stroke="#475569" stroke-width="1.3" stroke-dasharray="5 4" fill="none"/>
+<circle cx="5708.0" cy="1972.0" r="3" fill="#475569"/>
+<rect x="60" y="3119" width="6540" height="128" rx="10" fill="#ffffff" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="84.0" y="3141.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" text-anchor="start" >Légende</text>
+<line x1="84" y1="3163" x2="126" y2="3163" stroke="#0F766E" stroke-width="1.6"/>
+<text x="136.0" y="3167.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.8" fill="#334155" font-weight="normal" text-anchor="start" >Association binaire navigable dans les deux sens (rôles et multiplicités aux extrémités ; multiplicités placées près de la classe concernée)</text>
+<path d="M 1680 3163 L 1688 3158 L 1696 3163 L 1688 3168 Z" fill="#0F766E"/>
+<line x1="1696" y1="3163" x2="1722" y2="3163" stroke="#0F766E" stroke-width="1.6"/>
+<text x="1732.0" y="3167.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.8" fill="#334155" font-weight="normal" text-anchor="start" >Composition : User ◆— Session (seule relation ON DELETE CASCADE ; session créée par l&#x27;authentification, supprimée avec l&#x27;utilisateur)</text>
+<path d="M 84 3187 L 98 3180 L 98 3194 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="98" y1="3187" x2="126" y2="3187" stroke="#334155" stroke-width="1.6"/>
+<text x="136.0" y="3191.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.8" fill="#334155" font-weight="normal" text-anchor="start" >Généralisation : ApiError ─▷ Error (class ApiError extends Error — unique héritage réel du code)</text>
+<line x1="1680" y1="3187" x2="1722" y2="3187" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="1732.0" y="3191.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.8" fill="#334155" font-weight="normal" text-anchor="start" >Dépendance «use» : les 21 classes «service» importent ApiError (factorisée par une note ; 21 dépendances dans le XMI)</text>
+<rect x="84" y="3213" width="22" height="16" fill="#FFFBEB" stroke="#CA8A04" stroke-width="1.1"/>
+<text x="136.0" y="3225.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.8" fill="#334155" font-weight="normal" text-anchor="start" >Note. Les noms d&#x27;associations sont portés par le XMI et specification_classes.md ; les opérations des services sont statiques (fonctions exportées)</text>
+<text x="84.0" y="3241.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#64748b" font-weight="normal" text-anchor="start" >Lecture : chaque boîte «entity» correspond à un modèle Prisma et à une table PostgreSQL (nom de table indiqué dans l&#x27;en-tête) ; chaque attribut correspond à une colonne. {PK} clé primaire, {FK} clé étrangère, {U} contrainte d&#x27;unicité, [0..1] attribut optionnel (colonne nullable). Les types d&#x27;énumération (ex. UserStatus) sont ceux de schema.prisma / PostgreSQL.</text>
+</svg>
